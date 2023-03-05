@@ -1,6 +1,4 @@
-# Analyse de l'infrastructure Cloud
-
-_Groupe_     | _Auteur_
+_Groupe_   | _Auteur_
 ---------- | ----------
 2TM1-1     | Etudiant
 
