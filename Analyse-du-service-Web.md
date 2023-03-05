@@ -1,5 +1,3 @@
-# Analyse du service Web
-
 _Groupe_     | _Auteur_
 ---------- | ----------
 2TM1-1     | Etudiant
