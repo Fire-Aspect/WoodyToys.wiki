@@ -9,7 +9,7 @@ _Groupe_   | _Auteur_
 ## Identification des besoins techniques découlant de l'étape précédente
 
 
-## Choix des solutions d'hébergement
+## Identification des choix architecturaux à poser
 
    - ### Discussion des alternatives possibles
 
