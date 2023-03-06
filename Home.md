@@ -20,4 +20,4 @@ Le travail réalisé est dans la continuité du cours Administration Systèmes e
 
 ## Calendrier des échéances
 
-![Calendrier des échéances](https://moodle.ephec.be/pluginfile.php/481114/mod_page/intro/Capture%20d%E2%80%99%C3%A9cran%202023-02-10%20%C3%A0%2011.48.29.png)
+![Calendrier des échéances](https://user-images.githubusercontent.com/16897042/223119688-f7161234-c78d-4dbc-93bb-8e79f9a83e25.png)
