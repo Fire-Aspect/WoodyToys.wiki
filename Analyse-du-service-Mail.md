@@ -1,6 +1,6 @@
 _Groupe_     | _Auteur_
 ---------- | ----------
-2TM1-1     | Etudiant
+2TM1-1     | Désiré Saucez
 
 
 ## Identification des fonctionnalités et demandes liée au service
