@@ -1,4 +1,4 @@
-# Admin II - Groupe 2TM1-2 - Projet WoodyToys
+# Admin II - Groupe 2TM1-1 - Projet WoodyToys
 
 ## Membres du groupe
 
