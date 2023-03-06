@@ -1,6 +1,6 @@
-_Groupe_     | _Auteur_
+_Groupe_   | _Auteur_
 ---------- | ----------
-2TM1-1     | Etudiant
+2TM1-1     | Antoine Moens Pennewaert
 
 
 ## Identification des fonctionnalités et demandes liée au service
