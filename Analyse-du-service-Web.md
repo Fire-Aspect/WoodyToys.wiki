@@ -42,15 +42,14 @@ _Groupe_   | _Auteur_
         - Performances non primordiale car peut de visites espérées
         - Permet implémentation de sécurité
         - Open Source pour rester dans la démarche de développement durable  
+
    - ### Identification des solutions possibles
-        - Apache
-        - Tomcat
-        - NGINX
-        - LiteSpeed
-        - CentOS Stream
-        - Caddy
-        - Lighttpd
-        - Microsoft IIS
+        - Apache : possibilité de désactiver des modules pour performance, bon support d'IPV6, grande stabilité du à l'ancienneté et énorme documentation, grande communauté, bonne sécurité disponible avec proxy possible.
+        - Tomcat : écrit en java et utiliser pour faire tourner du java , est une déclinaison d'Apache.
+        - NGINX : léger, permet de faire de la répartition de ressource, IPV6, utiliser pour les grande nombre de connections. 
+        - Caddy : chiffrement HTTPS automatique, IPV6, facile d'utilisation.
+        - Lighttpd : rapide et efficace , plus économe, parfait si soucis de mémoire ou de puissance de calcul.
+     
    - ### Classification des solutions identifiées en regard des critères
 
    - ### Présentation du choix et justification de la solution sélectionnée
@@ -60,4 +59,5 @@ _Groupe_   | _Auteur_
 
 
 ## Bibliographie
-  - https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux
+  - https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux .
+  - ChatGPT pour aider avec le choix de la solution logiciel.
