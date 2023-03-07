@@ -1,9 +1,9 @@
 _Groupe_   | _Auteurs_
 ---------- | ----------
-2TM1-1     | Désiré Saucez, Antoine Moens, Carlos Iglesias
+2TM1-1     | Désiré Saucez
 
 ## Schéma
 
-![image](https://user-images.githubusercontent.com/16897042/223342966-530472e2-7b32-48e4-82c3-8993c2a5138d.png)
+![image](https://user-images.githubusercontent.com/16897042/223375691-de49103e-1882-4155-9637-36efdc728114.png)
 
 ## Description et motivation
