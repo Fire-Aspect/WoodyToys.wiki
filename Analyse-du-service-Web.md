@@ -5,15 +5,28 @@ _Groupe_   | _Auteur_
 
 ## Identification des fonctionnalités et demandes liée au service
 
+- Site vitrine statique publique.
+- Site b2b dynamique pour revendeurs.
+- Site dynamique de gestion interne non publique.
+- Solution dans une démarche de développement durable.
 
 ## Identification des besoins techniques découlant de l'étape précédente
 
+- Un serveur web hébergeant les sites.
+- Un site vitrine statique en HTML/CSS.
+- Un site b2b dynamique pour les revendeurs en PHP/MySQL.
+- Un site intranet dynamique pour les employés en PHP/MySQL.
+- Une base de données.
 
 ## Identification des choix architecturaux à poser
 
    - ### Discussion des alternatives possibles
+        . 1 seul serveur web en DMZ pour héberger les 3 sites
+        . 1 serveur web en DMZ hébergeant les sites publiques et 1 serveur web en interne pour héberger le site intranet
+        . 3 serveurs web pour chacun des sites.
 
    - ### Justification du choix posé
+        . Avoir le sites pour les internes possiblement disponible pour le publique n'est pas sécurisé, mais un serveur pour chaque sites n'est pas nécessaires, nous préférerons une séparation entre les sites publiques et internes avec 2 serveurs, un dans la DMZ avec les sites publiques et un autre dans l'intranet de l'entreprise
 
    - ### Traduction du choix d'architecture en schéma réseau
 
@@ -21,9 +34,23 @@ _Groupe_   | _Auteur_
 ## Choix des solutions logicielles
 
    - ### Détermination des critères de choix en regard des demandes du client
-
+        . Peut traiter l'IPV6
+        . Permet d'héberger des sites vitrines statique en HTML/CSS
+        . Permet d'héberger des sites dynamiques avec de la communication vers une DB en PHP
+        . Permet de faire un base de donnée en MySQL
+        . Compatible Linux
+        . Performances non primordiale car peut de visites espérées
+        . Permet implémentation de sécurité
+        . Open Source pour rester dans la démarche de développement durable  
    - ### Identification des solutions possibles
-
+        . Apache
+        . Tomcat
+        . NGINX
+        . LiteSpeed
+        . CentOS Stream
+        . Caddy
+        . Lighttpd
+        . Microsoft IIS
    - ### Classification des solutions identifiées en regard des critères
 
    - ### Présentation du choix et justification de la solution sélectionnée
