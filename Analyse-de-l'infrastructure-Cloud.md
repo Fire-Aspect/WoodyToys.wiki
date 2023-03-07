@@ -73,7 +73,7 @@ Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordab
 
 
 ## Bibliographie
-https://www.digitalocean.com/impact
+https://www.digitalocean.com/impact\n
 https://www.digitalocean.com/blog/aws-vs-digitalocean-cloud-platform
 https://www.digitalocean.com/community/questions/does-digital-ocean-have-a-dos-protection-stragegy
 https://clockwise.software/blog/amazon-web-services-introduction-largest-cloud-services-provider/
