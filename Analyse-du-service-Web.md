@@ -51,6 +51,11 @@ _Groupe_   | _Auteur_
         - Lighttpd : rapide et efficace , plus économe, parfait si soucis de mémoire ou de puissance de calcul.
      
    - ### Classification des solutions identifiées en regard des critères
+        - Apache
+        - NGINX
+        - Caddy
+        - Lighttpd
+        - Tomcat
 
    - ### Présentation du choix et justification de la solution sélectionnée
 
