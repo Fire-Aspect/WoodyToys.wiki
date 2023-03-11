@@ -19,6 +19,18 @@ _Groupe_   | _Auteur_
 
 ## Identification des choix architecturaux à poser
    - ### Discussion des alternatives possibles
+
+   - ### Justification du choix posé
+
+
+
+   - ### Traduction du choix d'architecture en schéma réseau
+
+
+## Choix des solutions d'hébergement
+
+   - ### Détermination des critères de choix en regard des besoins
+
 - Flexibilité :
 Tout d'abord, parlons des autres alternatives qui ont été trouvées.
 Bien qu'Amazon offre une certaine flexibilité dans ses services (comme le choix des systèmes d'exploitation Linux ou Windows) ou qu'il s'agisse d'une "Platform as a Service" (PaaS), cela semble être un avantage par rapport aux autres options du marché. Heroku utilise l'infrastructure d'Amazon pour offrir ses services, la flexibilité est donc la même. Et comme AWS, il s'agit d'une "plateforme en tant que service" (PaaS). Azure offre plus de flexibilité pour migrer et ses serveurs sont basés sur Windows.
@@ -32,8 +44,15 @@ En ce qui concerne la sécurité des services d'Amazon (et donc aussi de Heroku)
 - Développement durable :
 Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
 
+   - ### Identification des solutions possibles
 
-   - ### Justification du choix posé
+- Amazon AWS
+- Microsoft Azure
+- Digital Ocean
+- Heroku
+
+
+   - ### Classification des solutions identifiées en regard des critères
 
 - Flexibilité :
 Digital Ocean n'est pas à la traîne, même s'il est vrai que seuls les systèmes d'exploitation Linux peuvent être utilisés pour les serveurs, dans le cadre de ce projet, le système d'exploitation sur lequel le serveur sera basé n'est pas si pertinent. Il convient de noter que pour utiliser les services Azure, il faut payer un supplément pour la licence et par personne. Nous essayons de mettre en place l'hébergement du serveur et, en même temps, de réduire certains coûts pour l'entreprise.
@@ -49,23 +68,6 @@ Digital Ocean, en plus d'avoir un impact positif grâce à l'utilisation d'éner
 
 - (Bonus) Prix :
 Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordable, à partir de 5 $ par mois, ce qui est un bon point de départ pour les startups. Ce qui est une bonne chose, pour notre client, car de cette manière il peut également réduire ses coûts.
-
-   - ### Traduction du choix d'architecture en schéma réseau
-
-
-## Choix des solutions d'hébergement
-
-   - ### Détermination des critères de choix en regard des besoins
-
-   - ### Identification des solutions possibles
-
-- Amazon AWS
-- Microsoft Azure
-- Digital Ocean
-- Heroku
-
-
-   - ### Classification des solutions identifiées en regard des critères
 
    - ### Présentation du choix et justification de la solution sélectionnée
 
