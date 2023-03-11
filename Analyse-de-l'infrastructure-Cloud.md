@@ -18,11 +18,6 @@ _Groupe_   | _Auteur_
 - (Prix)
 
 ## Identification des choix architecturaux à poser
-- Amazon AWS
-- Microsoft Azure
-- Digital Ocean
-- Heroku
-
    - ### Discussion des alternatives possibles
 - Flexibilité :
 Tout d'abord, parlons des autres alternatives qui ont été trouvées.
@@ -63,6 +58,12 @@ Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordab
    - ### Détermination des critères de choix en regard des besoins
 
    - ### Identification des solutions possibles
+
+- Amazon AWS
+- Microsoft Azure
+- Digital Ocean
+- Heroku
+
 
    - ### Classification des solutions identifiées en regard des critères
 
