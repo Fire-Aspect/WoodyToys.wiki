@@ -11,11 +11,6 @@ _Groupe_   | _Auteur_
 - Avoir un focus sur le developpement durable
 
 ## Identification des besoins techniques découlant de l'étape précédente
-- Flexibilité
-- Fiabilité
-- Sécurité
-- Developpement durable
-- (Prix)
 
 ## Identification des choix architecturaux à poser
    - ### Discussion des alternatives possibles
@@ -30,6 +25,12 @@ _Groupe_   | _Auteur_
 ## Choix des solutions d'hébergement
 
    - ### Détermination des critères de choix en regard des besoins
+- Flexibilité
+- Fiabilité
+- Sécurité
+- Developpement durable
+- (Prix)
+
 
 - Flexibilité :
 Tout d'abord, parlons des autres alternatives qui ont été trouvées.
