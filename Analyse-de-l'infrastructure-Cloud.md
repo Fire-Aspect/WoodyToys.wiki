@@ -54,6 +54,13 @@ Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
 
    - ### Classification des solutions identifiées en regard des critères
 
+1. Digital Ocean
+2. Amazon AWS
+3. Heroku
+4. Microsoft Azure 
+
+   - ### Présentation du choix et justification de la solution sélectionnée
+
 - Flexibilité :
 Digital Ocean n'est pas à la traîne, même s'il est vrai que seuls les systèmes d'exploitation Linux peuvent être utilisés pour les serveurs, dans le cadre de ce projet, le système d'exploitation sur lequel le serveur sera basé n'est pas si pertinent. Il convient de noter que pour utiliser les services Azure, il faut payer un supplément pour la licence et par personne. Nous essayons de mettre en place l'hébergement du serveur et, en même temps, de réduire certains coûts pour l'entreprise.
 
@@ -68,9 +75,6 @@ Digital Ocean, en plus d'avoir un impact positif grâce à l'utilisation d'éner
 
 - (Bonus) Prix :
 Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordable, à partir de 5 $ par mois, ce qui est un bon point de départ pour les startups. Ce qui est une bonne chose, pour notre client, car de cette manière il peut également réduire ses coûts.
-
-   - ### Présentation du choix et justification de la solution sélectionnée
-
 
 ## Synthèse de la solution finale et de son architecture
 
