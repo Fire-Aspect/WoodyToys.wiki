@@ -55,6 +55,8 @@ Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
    - ### Classification des solutions identifiées en regard des critères
 
 1. Digital Ocean
+![image](https://user-images.githubusercontent.com/92795126/224505439-4841d98b-9d62-40a3-b0ea-29fcd8d4f289.png)
+
 2. Amazon AWS
 3. Heroku
 4. Microsoft Azure 
