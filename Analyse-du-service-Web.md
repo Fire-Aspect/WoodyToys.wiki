@@ -21,12 +21,12 @@ _Groupe_   | _Auteur_
 ## Identification des choix architecturaux à poser
 
    - ### Discussion des alternatives possibles
-        - 1 seul serveur web en DMZ pour héberger les 3 sites
-        - 1 serveur web en DMZ hébergeant les sites publiques et 1 serveur web en interne pour héberger le site intranet
-        - 3 serveurs web pour chacun des sites.
+        - 1 seul serveur web en DMZ pour héberger les 3 sites et la db
+        - 1 serveur web en DMZ hébergeant les sites publiques et 1 serveur web en interne pour héberger le site intranet et 1 serveur pour la db
+        - 3 serveurs web pour chacun des sites et 1 autre pour la db
 
    - ### Justification du choix posé
-        - Avoir le sites pour les internes possiblement disponible pour le publique n'est pas sécurisé, mais un serveur pour chaque sites n'est pas nécessaires, nous préférerons une séparation entre les sites publiques et internes avec 2 serveurs, un dans la DMZ avec les sites publiques et un autre dans l'intranet de l'entreprise
+        - Avoir le sites pour les internes et la db possiblement disponible pour le publique n'est pas sécurisé, mais un serveur pour chaque sites n'est pas nécessaires, nous préférerons une séparation entre les sites publiques et internes avec 2 serveurs, un dans la DMZ avec les sites publiques et un autre dans l'intranet de l'entreprise, la db serra aussi dans l'intranet mais dans une zone séparée pour que l'on puisse d'un coté empêcher un maximum de problèmes de sécurité venant du public et d'un autre coté limiter les ressources accessible par la trusted zone.  
 
    - ### Traduction du choix d'architecture en schéma réseau
 
@@ -37,8 +37,8 @@ _Groupe_   | _Auteur_
         - Peut traiter l'IPV6
         - Permet d'héberger des sites vitrines statique en HTML/CSS
         - Permet d'héberger des sites dynamiques avec de la communication vers une DB en PHP
-        - Permet de faire un base de donnée en MySQL
         - Compatible Linux
+        - Compatible avec du virtual hosting
         - Performances non primordiale car peut de visites espérées
         - Permet implémentation de sécurité
         - Open Source pour rester dans la démarche de développement durable  
