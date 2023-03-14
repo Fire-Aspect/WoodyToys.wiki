@@ -14,6 +14,7 @@ _Groupe_   | _Auteur_
 
 ## Identification des choix architecturaux à poser
    - ### Discussion des alternatives possibles
+## Amazon AWS
 
 #### Infrastructure mondiale
 
