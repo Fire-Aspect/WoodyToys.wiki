@@ -12,6 +12,16 @@ _Groupe_   | _Auteur_
 
 ## Identification des besoins techniques découlant de l'étape précédente
 
+Flexibilité pour migrer les données : Pour répondre à ce besoin, il est important d'avoir une infrastructure cloud qui permet la migration facile des données. Cela pourrait nécessiter une solution de stockage de données avec une intégration facile et une capacité d'expansion rapide, ainsi que des outils de migration de données automatisés pour faciliter le processus de migration.
+
+Sécurisé : Pour répondre à ce besoin, il est important de s'assurer que l'infrastructure cloud est hautement sécurisée. Cela pourrait nécessiter des fonctionnalités de sécurité avancées, telles que la détection des menaces, la prévention des intrusions, le cryptage des données et l'authentification à deux facteurs.
+
+Infrastructure sur base des conteneurs : Pour répondre à ce besoin, il est important d'avoir une plateforme cloud qui prend en charge l'utilisation de conteneurs. Cela pourrait nécessiter une infrastructure cloud compatible avec les technologies de conteneurs tels que Kubernetes, Docker ou OpenShift.
+
+Avoir un focus sur le developpement durable : Pour répondre à ce besoin, il est important de choisir une infrastructure cloud qui prend en compte les questions environnementales. Cela pourrait inclure l'utilisation de centres de données alimentés par des sources d'énergie renouvelable, ainsi que la mise en place de politiques et de pratiques durables pour minimiser l'impact environnemental.
+
+En somme, pour répondre aux besoins fonctionnels énoncés, il est important de choisir une infrastructure cloud flexible, hautement sécurisée, compatible avec les technologies de conteneurs et qui prend en compte les préoccupations environnementales.
+
 ## Identification des choix architecturaux à poser
    - ### Discussion des alternatives possibles
 ## Amazon AWS
