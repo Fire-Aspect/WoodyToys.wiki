@@ -5,8 +5,15 @@ _Groupe_     | _Auteur_
 
 ## Identification des fonctionnalités et demandes liée au service
 
+* Une adresse mail par employé, sous la forme nom.prenom@woodytoys.be
+* Une adresse mail générique - contact@woodytoys.be - redirigé vers la secrétaire
+* Une adresse mail générique - b2b@woodytoys.be - redirigé sur les commerciaux
+* Les employés doivent pouvoir lire et envoyer des mails via un client mail classique (aussi bien sur les postes de l'entreprise que sur leurs machines personnelles)
 
 ## Identification des besoins techniques découlant de l'étape précédente
+
+Les besoins techniques découlant des fonctionnalités citées ci-dessus seront :
+Un nom de domaine public (qui sera ici "woodytoys.be")
 
 
 ## Identification des choix architecturaux à poser
