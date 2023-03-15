@@ -63,6 +63,6 @@ _Groupe_   | _Auteur_
 
 
 ## Bibliographie
-  - [Top des logiciels serveur](https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux) .
+  - [Top des logiciels serveur](https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux) 
   - ChatGPT pour aider avec le choix de la solution logiciel.
-  - https://cloud7.news/hosting/open-source-web-servers-linux/ .
+  - [Meilleurs logiciel serveur Linux](https://cloud7.news/hosting/open-source-web-servers-linux/) 
