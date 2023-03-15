@@ -1,6 +1,6 @@
 _Groupe_   | _Auteurs_
 ---------- | ----------
-2TM1-1     | Désiré Saucez, Antoine Moens, Carlos Iglesias
+2TM1-1     | Désiré Saucez - Antoine Moens Pennewaert - Carlos Antonio Iglesias Garcia
 
 ## Schéma
 
