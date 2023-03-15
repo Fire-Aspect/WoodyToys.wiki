@@ -63,6 +63,19 @@ Cependant, il existe quelques différences, par exemple :
 
    - ### Justification du choix posé
 
+Amazon AWS est l'un des fournisseurs de services cloud les plus populaires sur le marché, et il y a de bonnes raisons pour lesquelles il est souvent préféré à d'autres options telles que Microsoft Azure, Heroku et Digital Ocean. Voici quelques-unes des principales raisons pour lesquelles à tenir en compte pour choisir Amazon AWS :
+
+Évolutivité : Amazon AWS est conçu pour être hautement évolutif, ce qui signifie qu'on peut facilement augmenter ou diminuer la capacité de l'infrastructure en fonction des besoins de l'entreprise. Cela vous permet de répondre rapidement aux changements du marché ou aux pics de trafic, sans avoir à investir dans de nouveaux équipements coûteux.
+
+Large gamme de services : Amazon AWS offre une large gamme de services cloud, allant du stockage et du calcul à la sécurité et à l'analyse des données. Cela signifie qu'on peut trouver tous les services dont on a besoin sur une seule plate-forme, ce qui simplifie la gestion et la surveillance de l'infrastructure.
+
+Flexibilité : Amazon AWS offre un haut niveau de flexibilité, ce qui signifie qu'on peut facilement personnaliser l'infrastructure pour répondre aux besoins spécifiques de l'entreprise. On peut choisir parmi plusieurs types d'instances et de configurations pour trouver la solution qui convient le mieux aux besoins.
+
+Sécurité : Amazon AWS est hautement sécurisé, avec des mesures de sécurité intégrées à tous les niveaux de l'infrastructure. Cela va nous permettre de stocker et de traiter des données sensibles en toute sécurité, sans avoir à nous soucier des menaces potentielles.
+
+Communauté active : Amazon AWS dispose d'une communauté active d'utilisateurs et de développeurs, ce qui signifie qu'on peut trouver rapidement des réponses aux questions et des solutions aux problèmes. Cette communauté est également une source d'inspiration et de nouvelles idées pour améliorer l'infrastructure cloud.
+
+En fin de compte, Amazon AWS est un choix judicieux pour toute entreprise qui cherche à tirer parti de la puissance et de la flexibilité du cloud. Avec ses nombreux services, son évolutivité, sa sécurité et sa communauté active, Amazon AWS offre une solution complète et fiable pour toutes les exigences de l'entreprise.
 
 
    - ### Traduction du choix d'architecture en schéma réseau
