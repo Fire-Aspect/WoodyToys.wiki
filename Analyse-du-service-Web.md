@@ -44,9 +44,9 @@ _Groupe_   | _Auteur_
         - Open Source pour rester dans la démarche de développement durable  
 
    - ### Identification des solutions possibles
-        - Apache : possibilité de désactiver des modules pour performance, bon support d'IPV6, grande stabilité du à l'ancienneté et énorme documentation, grande communauté, bonne sécurité disponible avec proxy possible.
+        - Apache : possibilité de désactiver des modules pour performance, bon support d'IPV6, grande stabilité du à l'ancienneté et énorme documentation, grande communauté, bonne sécurité disponible avec proxy possible, supporte le PHP nativement et permet de l'interpréter.
         - Tomcat : écrit en java et utiliser pour faire tourner du java , est une déclinaison d'Apache.
-        - NGINX : léger, permet de faire de la répartition de ressource, IPV6, utiliser pour les grande nombre de connections. 
+        - NGINX : léger, permet de faire de la répartition de ressource, IPV6, utiliser pour les grande nombre de connections, supporte le PHP mais ne l'interprète pas. 
         - Caddy : chiffrement HTTPS automatique, IPV6, facile d'utilisation.
         - Lighttpd : rapide et efficace , plus économe, parfait si soucis de mémoire ou de puissance de calcul.
      
@@ -58,9 +58,8 @@ _Groupe_   | _Auteur_
         - Tomcat
 
    - ### Présentation du choix et justification de la solution sélectionnée
-
-
-## Synthèse de la solution finale et de son architecture
+**APACHE:**
+- En vue des besoins de l'entreprise, nous avons décider d'utilier Apache pour notre solution web. Le choix était serré avec NGINX car la majorité des critères sont remplit par les deux, mais nous préférons la stabilité d'Apache. De plus, Apache permet de directement interpreter le PHP, alors que NGINX sert simplement de proxy inverse pour diriger les demandes vers un serveur FastCGI qui exécute le code PHP et renvoie les résultats à NGINX pour qu'ils soient servis au client. 
 
 
 ## Bibliographie
