@@ -55,6 +55,12 @@ L'évolutivité d'Azure est bonne. Si l'application/le serveur web grandit et co
 
 L'équilibrage de la charge sur une application Azure est assez facile. Si la charge augmente ou diminue, une requête peut augmenter ou réduire le nombre d'instances. Et comme le service est facturé à l'heure pour chaque instance, il n'y a qu'un paiement pour la capacité utilisée.
 
+## Heroku
+À propos d'Heroku, il n'y a pas grand-chose à dire, car il utilise les instances d'Amazon pour exécuter ses services.
+Cependant, il existe quelques différences, par exemple :
+- Heroku est une plate-forme cloud basée sur des conteneurs offrant (PaaS), tandis qu'AWS est une plate-forme de services cloud sécurisée fournissant IaaS, PaaS et SaaS.
+- Il est assez facile de commencer à utiliser Heroku, et le prix de ses services est un peu moins élevé que celui d'Amazon.
+
    - ### Justification du choix posé
 
 
@@ -71,17 +77,6 @@ L'équilibrage de la charge sur une application Azure est assez facile. Si la ch
 - Developpement durable
 - (Prix)
 
-
-- Flexibilité :
-Tout d'abord, parlons des autres alternatives qui ont été trouvées.
-Bien qu'Amazon offre une certaine flexibilité dans ses services (comme le choix des systèmes d'exploitation Linux ou Windows) ou qu'il s'agisse d'une "Platform as a Service" (PaaS), cela semble être un avantage par rapport aux autres options du marché. Heroku utilise l'infrastructure d'Amazon pour offrir ses services, la flexibilité est donc la même. Et comme AWS, il s'agit d'une "plateforme en tant que service" (PaaS). Azure offre plus de flexibilité pour migrer et ses serveurs sont basés sur Windows.
-
-- Fiabilité :
-La fiabilité des services AWS est assez bonne, lorsqu'une zone tombe en panne, une autre zone prend le relais pour éviter de remarquer l'indisponibilité du serveur ; à cet égard, les autres services adoptent une stratégie similaire, il n'y a donc pas de préférence en termes de fiabilité.
-
-- Sécurité :
-En ce qui concerne la sécurité des services d'Amazon (et donc aussi de Heroku) et d'Azure, ces serveurs sont toujours exposés à divers types d'attaques telles que l'"attaque DOS", qui oblige à redémarrer ou à arrêter les serveurs concernés.
-
 - Développement durable :
 Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
 
@@ -95,30 +90,16 @@ Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
 
    - ### Classification des solutions identifiées en regard des critères
 
-1. Digital Ocean 
+1. Amazon AWS
 
-2. Amazon AWS
+2. Heroku
 
-3. Heroku
+3. Microsoft Azure 
 
-4. Microsoft Azure 
+4. Digital Ocean
 
    - ### Présentation du choix et justification de la solution sélectionnée
 
-- Flexibilité :
-Digital Ocean n'est pas à la traîne, même s'il est vrai que seuls les systèmes d'exploitation Linux peuvent être utilisés pour les serveurs, dans le cadre de ce projet, le système d'exploitation sur lequel le serveur sera basé n'est pas si pertinent. Il convient de noter que pour utiliser les services Azure, il faut payer un supplément pour la licence et par personne. Nous essayons de mettre en place l'hébergement du serveur et, en même temps, de réduire certains coûts pour l'entreprise.
-
-- Fiabilité :
-La fiabilité des services AWS est assez bonne, lorsqu'une zone tombe en panne, une autre zone prend le relais pour éviter de remarquer l'indisponibilité du serveur ; à cet égard, les autres services adoptent une stratégie similaire, il n'y a donc pas de préférence en termes de fiabilité.
-
-- Sécurité :
-Bien que Digital Ocean soit également exposé, il est assez bien protégé, même si une attaque DDoS se produit sur le centre de données, les sites peuvent toujours être utilisés normalement. Et bien sûr, vous pouvez utiliser des mesures de sécurité supplémentaires comme le pare-feu, cloudflare ; ces dernières options peuvent être mises en œuvre sur les autres services bien sûr, mais vous devez tenir compte de la sécurité des centres de données et de la fiabilité de ceux-ci.
-
-- Développement durable :
-Digital Ocean, en plus d'avoir un impact positif grâce à l'utilisation d'énergies renouvelables, accorde également des subventions à un large éventail d'organisations. Il sensibilise également à la compréhension de l'empreinte carbone et identifie d'importants domaines environnementaux et sociaux.
-
-- (Bonus) Prix :
-Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordable, à partir de 5 $ par mois, ce qui est un bon point de départ pour les startups. Ce qui est une bonne chose, pour notre client, car de cette manière il peut également réduire ses coûts.
 
 ## Synthèse de la solution finale et de son architecture
 
@@ -133,3 +114,4 @@ Parmi toutes les options mentionnées ci-dessus, Digital Ocean a un prix abordab
 - Gupta, B., Mittal, P., & Mufti, T. (2021, March). A review on Amazon web service (AWS), Microsoft azure & Google cloud platform (GCP) services. In Proceedings of the 2nd International Conference on ICT for Digital, Smart, and Sustainable Development, ICIDSSD 2020, 27-28 February 2020, Jamia Hamdard, New Delhi, India.
 - Azure, M. (2016). Microsoft azure. línea]. Available: https://docs. microsoft. com/es-es/azure/virtual-machines/linux/quick-createportal.[Último acceso: 10 Diciembre 2017].
 - Gandhi, V. A., & Kumbharana, C. K. (2014). Comparative study of Amazon EC2 and Microsoft Azure cloud architecture. International Journal of Advanced Networking & Applications, 117-123.
+- Taylor, D. (2023, February 25). Heroku vs AWS: What is the Difference? Guru99. https://www.guru99.com/heroku-vs-aws.html
