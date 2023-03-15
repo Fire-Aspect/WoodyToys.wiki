@@ -28,6 +28,12 @@ Il faut donc :
 
    - ### Discussion des alternatives possibles
 
+1. Architecture monolithique : il n'existe qu'un seul serveur qui gère tout le service mail et donc toutes ses fonctionnalités liées. La mise en place de ce fait en est simplifiée mais du à la centralisation de ce service sur un seul serveur, la maintenance (notamment en cas de panne) ainsi que l'éventuelle expansion de l'entreprise peut-être plus difficile à gérer.
+2. Architecture client-serveur : dans cette architecture, le service de messagerie est divisé en deux parties. D'un côté le serveur de messagerie et de l'autre les clients de messageries (exemples : Outlook, Apple mail, etc...) qui se connectent au serveur afin de pouvoir envoyer ou recevoir des emails.
+3. Architecture en nuage (cloud) : 
+4. Architecture distribuée : 
+5. Architecture hybride : 
+
    - ### Justification du choix posé
 
    - ### Traduction du choix d'architecture en schéma réseau
