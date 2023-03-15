@@ -40,7 +40,7 @@ _Groupe_   | _Auteur_
         - Compatible Linux
         - Compatible avec du virtual hosting
         - Performances non primordiale car peut de visites espérées
-        - Permet implémentation de sécurité
+        - Permet implémentation de sécurité (https)
         - Open Source pour rester dans la démarche de développement durable  
 
    - ### Identification des solutions possibles
