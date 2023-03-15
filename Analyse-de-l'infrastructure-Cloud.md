@@ -22,11 +22,11 @@ Amazon AWS compte des centaines de milliers de clients dans plus de 190 pays. Le
 
 #### Sécurité 
 
-Le nuage AWS est l'un des environnements informatiques en nuage les plus flexibles et les plus sûrs qui soient. Il est extrêmement évolutif, très fiable et permet aux clients de déployer des applications et des données très rapidement et en toute sécurité.
+Le Cloud AWS est l'un des environnements informatiques en nuage les plus flexibles et les plus sûrs qui existent. Il est extrêmement évolutif, très fiable et permet aux clients de déployer des applications et des données très rapidement et en toute sécurité.
 
 #### Compute/ Services d'hébergement flexibles
 
-Avec Amazon Compute Cloud, il est facile pour les développeurs et les administrateurs système de faciliter l'informatique à l'échelle du web. Et vous pouvez faire des économies parce que vous pouvez payer exactement pour les ressources que vous utilisez, de sorte que les coûts de maintenance peuvent être inférieurs. En outre, le taux de paiement est faible pour la capacité de calcul que vous consommez.
+Avec Amazon Compute Cloud, il est facile pour les développeurs et les administrateurs de systèmes de faciliter la scalabilité du web. Et vous pouvez faire des économies parce que vous pouvez payer exactement pour les ressources que vous utilisez, de sorte que les coûts de maintenance peuvent être inférieurs. En outre, le taux de paiement est faible pour la capacité de calcul que vous consommez.
 Vous pouvez choisir parmi différents types d'instances, de systèmes d'exploitation, etc. Vous pouvez donc configurer votre serveur comme vous le souhaitez et, en fonction du budget, vous pouvez modifier les composants que vous utiliserez pour le serveur. 
 
 #### Évolutivité
