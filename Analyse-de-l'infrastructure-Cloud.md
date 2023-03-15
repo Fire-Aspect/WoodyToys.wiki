@@ -16,7 +16,7 @@ Flexibilité pour migrer les données : Pour répondre à ce besoin, il est impo
 
 Sécurisé : Pour répondre à ce besoin, il est important de s'assurer que l'infrastructure cloud est hautement sécurisée. Cela pourrait nécessiter des fonctionnalités de sécurité avancées, telles que la détection des menaces, la prévention des intrusions, le cryptage des données et l'authentification à deux facteurs.
 
-Infrastructure sur base des conteneurs : Pour répondre à ce besoin, il est important d'avoir une plateforme cloud qui prend en charge l'utilisation de conteneurs. Cela pourrait nécessiter une infrastructure cloud compatible avec les technologies de conteneurs tels que Kubernetes, Docker ou OpenShift.
+Infrastructure sur base des conteneurs : Pour répondre à ce besoin, il est important d'avoir une plateforme cloud qui prend en charge l'utilisation de conteneurs. Cela pourrait nécessiter une infrastructure cloud compatible avec les technologies de conteneurs comme Docker.
 
 Avoir un focus sur le developpement durable : Pour répondre à ce besoin, il est important de choisir une infrastructure cloud qui prend en compte les questions environnementales. Cela pourrait inclure l'utilisation de centres de données alimentés par des sources d'énergie renouvelable, ainsi que la mise en place de politiques et de pratiques durables pour minimiser l'impact environnemental.
 
