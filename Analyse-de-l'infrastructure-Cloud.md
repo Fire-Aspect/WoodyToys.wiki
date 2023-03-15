@@ -37,6 +37,24 @@ Les serveurs Amazon permettent d'augmenter ou de réduire la capacité en quelqu
 
 Amazon EC2 offre un environnement très fiable où le remplacement des instances peut se faire rapidement, de sorte que le serveur reste toujours opérationnel. Si la charge du réseau est faible, la capacité diminue automatiquement, et si la charge du réseau est élevée, la capacité augmente en fonction des demandes de trafic.
 
+## Microsoft Azure
+
+#### Flexibilité hybride
+
+Vous pouvez migrer un serveur Windows vers Azure et gagner en agilité et en efficacité. De cette manière, vous maintenez la cohérence entre les environnements en nuage. Microsoft Azure offre les trois types d'informatique en nuage (SaaS, PaaS, Iaas).
+
+#### Facilité de déploiement
+
+Possibilité de migrer des applications/pages existantes sans modifications. Azure est une solution sans maintenance. Lorsqu'une application est déployée, Microsoft s'occupe du logiciel, des correctifs et des sauvegardes.
+
+#### Évolutivité
+
+L'évolutivité d'Azure est bonne. Si l'application/le serveur web grandit et compte de nombreux utilisateurs ou consomme une quantité massive de données. Dans ce cas, l'ajout de machines supplémentaires avec Azure est aussi simple que la modification d'une valeur dans le fichier de configuration.
+
+#### Compute/ Services d'hébergement flexibles
+
+L'équilibrage de la charge sur une application Azure est assez facile. Si la charge augmente ou diminue, une requête peut augmenter ou réduire le nombre d'instances. Et comme le service est facturé à l'heure pour chaque instance, il n'y a qu'un paiement pour la capacité utilisée.
+
    - ### Justification du choix posé
 
 
