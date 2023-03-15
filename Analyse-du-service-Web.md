@@ -36,7 +36,7 @@ _Groupe_   | _Auteur_
    - ### Détermination des critères de choix en regard des demandes du client
         - Peut traiter l'IPV6
         - Permet d'héberger des sites vitrines statique en HTML/CSS
-        - Permet d'héberger des sites dynamiques avec de la communication vers une DB en PHP
+        - Permet d'héberger des sites dynamiques en PHP avec de la communication vers une DB
         - Compatible Linux
         - Compatible avec du virtual hosting
         - Performances non primordiale car peut de visites espérées
