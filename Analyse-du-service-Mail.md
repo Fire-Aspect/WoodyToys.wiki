@@ -13,8 +13,16 @@ _Groupe_     | _Auteur_
 ## Identification des besoins techniques découlant de l'étape précédente
 
 Les besoins techniques découlant des fonctionnalités citées ci-dessus seront :
-Un nom de domaine public (qui sera ici "woodytoys.be")
+* Un nom de domaine public qui sera ici "woodytoys.be"
+* Un serveur de messagerie pour héberger les comptes de messagerie électronique
+* Une base de données pour stocker les informations relatives aux comptes de messagerie
+* Compatibilité des différents clients de messagerie utilisés par les employés
 
+Il faut donc : 
+* Réserver le nom de domaine
+* Choisir l'agencement physique sur le schéma réseau global de l'entreprise et configurer le serveur de messagerie --> Comment peut-on assurer la redondance pour la stabilité du service ?
+* Créer les comptes de messagerie des employés
+* Configurer les clients sur les postes de l'entreprise et assurer la compatibilité avec les clients des machines personnelles
 
 ## Identification des choix architecturaux à poser
 
