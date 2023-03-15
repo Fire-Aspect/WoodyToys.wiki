@@ -116,6 +116,8 @@ Les services Amazon, Heroku et Azure sont réputés être "100 % verts".
 
 ## Synthèse de la solution finale et de son architecture
 
+En conclusion, Amazon AWS s'avère être un choix judicieux pour les entreprises qui cherchent à utiliser le cloud pour leurs activités. Parmi les raisons qui justifient ce choix, on peut citer l'évolutivité de l'infrastructure, la large gamme de services offerts, la flexibilité de la plateforme, la sécurité hautement développée, ainsi que la communauté active d'utilisateurs et de développeurs. Avec ces avantages, Amazon AWS offre une solution complète et fiable pour toutes les exigences de votre entreprise.
+
 
 ## Bibliographie
 - Impact Overview | DigitalOcean. (n.d.). https://www.digitalocean.com/impact
