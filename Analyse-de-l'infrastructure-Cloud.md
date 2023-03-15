@@ -61,6 +61,30 @@ Cependant, il existe quelques différences, par exemple :
 - Heroku est une plate-forme cloud basée sur des conteneurs offrant (PaaS), tandis qu'AWS est une plate-forme de services cloud sécurisée fournissant IaaS, PaaS et SaaS.
 - Il est assez facile de commencer à utiliser Heroku, et le prix de ses services est un peu moins élevé que celui d'Amazon.
 
+## Digital Ocean
+
+Simplicité d'utilisation : DigitalOcean offre une interface utilisateur claire et concise qui permet de créer rapidement et facilement des instances de serveur. Les utilisateurs peuvent facilement naviguer dans le tableau de bord et effectuer des tâches telles que la création de serveurs, l'ajout de stockage et la gestion de réseaux.
+
+#### Flexibilité en termes de choix de configuration
+
+Les utilisateurs peuvent choisir parmi une variété de tailles de serveurs, de distributions Linux et de régions de datacenters, ce qui permet de personnaliser l'infrastructure en fonction des besoins spécifiques de l'entreprise. Cette flexibilité permet également de s'adapter aux pics de trafic et à la croissance future de l'entreprise.
+
+#### Haute disponibilité
+
+Les serveurs de DigitalOcean sont situés dans des centres de données de haute qualité et la plateforme offre des garanties de disponibilité élevées pour assurer la disponibilité des applications et des données. Les temps de réponse rapides et la bonne connectivité réseau offrent une expérience utilisateur fluide et efficace.
+
+#### Abordable
+
+DigitalOcean est une option abordable pour les petites et moyennes entreprises qui cherchent à héberger leurs applications ou sites web sur le cloud. Les tarifs sont compétitifs, avec une tarification simple et transparente qui permet aux utilisateurs de prévoir facilement leurs coûts.
+
+#### Serveurs performants
+
+DigitalOcean utilise des serveurs performants et modernes avec des disques SSD pour offrir des temps de chargement rapides et une expérience utilisateur fluide.
+
+#### Service à la clientèle
+
+DigitalOcean propose un service à la clientèle réactif et efficace, avec un support disponible 24 heures sur 24 et 7 jours sur 7 par chat en direct et par courrier électronique.
+
    - ### Justification du choix posé
 Dans l'analyse du choix d'une infrastructure pour l'hébergement cloud, il est crucial de prendre en compte différents facteurs tels que la fiabilité, la sécurité, l'évolutivité et la flexibilité de la plateforme. Dans ce contexte, Amazon AWS est un choix judicieux par rapport à d'autres fournisseurs de services cloud tels que Microsoft Azure, Heroku et Digital Ocean.
 
