@@ -62,7 +62,17 @@ Cependant, il existe quelques différences, par exemple :
 - Il est assez facile de commencer à utiliser Heroku, et le prix de ses services est un peu moins élevé que celui d'Amazon.
 
    - ### Justification du choix posé
+Dans l'analyse du choix d'une infrastructure pour l'hébergement cloud, il est crucial de prendre en compte différents facteurs tels que la fiabilité, la sécurité, l'évolutivité et la flexibilité de la plateforme. Dans ce contexte, Amazon AWS est un choix judicieux par rapport à d'autres fournisseurs de services cloud tels que Microsoft Azure, Heroku et Digital Ocean.
 
+Tout d'abord, Amazon AWS offre une gamme complète de services cloud qui couvre tous les aspects de l'infrastructure, allant du stockage et du calcul à la sécurité et à l'analyse des données. Cette gamme de services est plus large et plus profonde que ce que les autres fournisseurs offrent.
+
+Ensuite, Amazon AWS est hautement évolutif, ce qui signifie que vous pouvez facilement ajuster la capacité de l'infrastructure en fonction de la croissance de votre entreprise. Cela permet de répondre rapidement aux changements du marché ou aux pics de trafic, sans avoir à investir dans de nouveaux équipements coûteux.
+
+De plus, Amazon AWS est hautement sécurisé, avec des mesures de sécurité intégrées à tous les niveaux de l'infrastructure. Les données sont stockées dans des centres de données sécurisés et conformes aux normes de l'industrie, et la plateforme offre une large gamme d'options de sécurité pour répondre aux besoins de votre entreprise.
+
+Enfin, Amazon AWS offre une grande flexibilité en termes de personnalisation de l'infrastructure pour répondre aux besoins spécifiques de votre entreprise. Vous pouvez choisir parmi plusieurs types d'instances et de configurations pour trouver la solution qui convient le mieux à vos besoins.
+
+En conclusion, si vous recherchez une plateforme cloud fiable, évolutive, sécurisée et flexible pour votre entreprise, Amazon AWS est le choix judicieux par rapport à Microsoft Azure, Heroku et Digital Ocean.
 
    - ### Traduction du choix d'architecture en schéma réseau
 
