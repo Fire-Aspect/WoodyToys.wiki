@@ -14,25 +14,22 @@ _Groupe_     | _Auteur_
 
 Les besoins techniques découlant des fonctionnalités citées ci-dessus seront :
 * Un nom de domaine public qui sera ici "woodytoys.be"
-* Un serveur de messagerie pour héberger les comptes de messagerie électronique
+* Un serveur de messagerie pour héberger les comptes de messagerie électronique et leurs données relatives
 * Une base de données pour stocker les informations relatives aux comptes de messagerie
 * Compatibilité des différents clients de messagerie utilisés par les employés
 
 Il faut donc : 
 * Réserver le nom de domaine
-* Choisir l'agencement physique sur le schéma réseau global de l'entreprise et configurer le serveur de messagerie --> Comment peut-on assurer la redondance pour la stabilité du service ?
+* Choisir l'agencement physique sur le schéma réseau global de l'entreprise et configurer le/les serveur(s) de messagerie
+* Choisir une architecture pour la gestion des entités utilisateurs et le stockage des boites mails
 * Créer les comptes de messagerie des employés
-* Configurer les clients sur les postes de l'entreprise et assurer la compatibilité avec les clients des machines personnelles
+* Configurer les clients sur les postes de l'entreprise et tester la compatibilité avec les clients se trouvant sur les machines personnelles
 
 ## Identification des choix architecturaux à poser
 
    - ### Discussion des alternatives possibles
 
-1. Architecture monolithique : il n'existe qu'un seul serveur qui gère tout le service mail et donc toutes ses fonctionnalités liées. La mise en place de ce fait en est simplifiée mais du à la centralisation de ce service sur un seul serveur, la maintenance (notamment en cas de panne) ainsi que l'éventuelle expansion de l'entreprise peut-être plus difficile à gérer.
-2. Architecture client-serveur : dans cette architecture, le service de messagerie est divisé en deux parties. D'un côté le serveur de messagerie et de l'autre les clients de messageries (exemples : Outlook, Apple mail, etc...) qui se connectent au serveur afin de pouvoir envoyer ou recevoir des emails.
-3. Architecture en nuage (cloud) : 
-4. Architecture distribuée : 
-5. Architecture hybride : 
+
 
    - ### Justification du choix posé
 
