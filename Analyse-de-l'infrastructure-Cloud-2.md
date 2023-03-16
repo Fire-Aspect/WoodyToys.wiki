@@ -36,6 +36,8 @@ Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation 
 
    - ### Justification du choix posé
 
+je choisis le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts  pour la développement durable et  parce que l’utilisation de CaaS permet à une organisation de ne payer que les services utilisés, tels que l’équilibrage des charges, la planification et les instances de calcul. Le CaaS peut également aider les clients à réduire les coûts d’infrastructure, de licences logicielles et d’exploitation.
+
    - ### Traduction du choix d'architecture en schéma réseau
 
 
@@ -43,8 +45,31 @@ Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation 
 
    - ### Détermination des critères de choix en regard des besoins
 
-   - ### Identification des solutions possibles
 
+   - ### Identification des solutions possibles
+#### AZURE : 
+
+Azure est la plateforme de cloud computing la plus puissante et la plus conviviale. De nombreuses organisations migrent vers cette plateforme en raison de sa facilité d’utilisation et de ses résultats rapides. Si vous êtes un administrateur Windows, vous pouvez utiliser Azure sans apprendre quoi que ce soit de nouveau, car il ne nécessite aucune nouvelle installation. Vous pouvez intégrer le serveur Windows aux instances en cloud pour créer des environnements hybrides. Azure fournit des outils merveilleux tels que la base de données SQL, Active Directory, etc. selon les besoins de l’utilisateur.
+
+#### AWS: 
+
+AWS est également une plateforme en cloud conviviale pour les utilisateurs. Mais elle est un peu plus complexe qu’Azure car l’utilisateur doit apprendre de nouvelles configurations et fonctionnalités du système. De plus, l’utilisateur doit installer de nouvelles installations et comprendre tous les paramètres d’un système. 
+
+#### Pcloud:
+
+pCloud permet d’obtenir 10 Go gratuitement. Cet espace peut être rapidement doublé :   en parrainant des amis ou de la famille (1 Go par personne),  en suivant un tutoriel (3 Go),  ou en synchronisant vos comptes sur différents réseaux sociaux.
+
+En ce qui concerne les offres payantes, pCloud propose 500 Go pour 3,99 $, 1 To pour 7,99 $, et à partir de 5 To pour les utilisateurs professionnels. Il n’y a pas de restriction sur la taille des fichiers. 
+
+#### Google Drive :
+
+Google Drive constitue actuellement l’épicentre des différents services de Google. La création d’un compte Google permet de disposer de 15 Go d’espace gratuit. Les utilisateurs de Gmail ou de YouTube bénéficient donc directement d’un compte Google Drive. L’achat d’un Chromebook permet de bénéficier de 100 Go gratuits pendant 2 ans. Il en va de même pour certains appareils Android.
+
+#### OneDrive :
+
+Le compte basique OneDrive offre 5Go de stockage gratuit. Un abonnement à Office 365 permet de bénéficier d’un espace de 1To.
+
+Ce service utilise le design Modern UI de Microsoft. Les lignes sont nettes, l’interface épurée. L’utilisateur peut choisir entre un système de tri par boîtes ou une arborescence plus traditionnelle. Les fichiers et dossiers peuvent être créés sur le web, y compris les formats Office et OneNote grâce à l’intégration d’Office Online.
 
    - ### Classification des solutions identifiées en regard des critères
 
