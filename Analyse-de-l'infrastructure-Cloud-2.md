@@ -85,6 +85,7 @@ Ce service utilise le design Modern UI de Microsoft. Les lignes sont nettes, l�
 
 Je vais finalement choisir Azure parce qu’il garde un œil proactif sur les performances des conteneurs et leur disponibilité.
 Certaines des fonctionnalités populaires qu'il offre :
+
     • Interagit directement avec Docker, ce qui supprime la complexité et les API supplémentaires inutiles
 
     • Fournit une sécurité de niveau entreprise à exécuter Linux moderne et traditionnel ou des applications Windows dans un conteneur docker
