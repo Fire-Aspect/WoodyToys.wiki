@@ -77,4 +77,17 @@ Ce service utilise le design Modern UI de Microsoft. Les lignes sont nettes, l�
 
 ## Synthèse de la solution finale et de son architecture
 
+Je vais finalement choisir Azure parce qu’il garde un œil proactif sur les performances des conteneurs et leur disponibilité.
+Certaines des fonctionnalités populaires qu'il offre :
+    • Interagit directement avec Docker, ce qui supprime la complexité et les API supplémentaires inutiles
+
+    • Fournit une sécurité de niveau entreprise à exécuter Linux moderne et traditionnel ou des applications Windows dans un conteneur docker
+
+    • Donne une distribution Linux personnalisée pour la meilleure expérience docker
+
+    • Fonction d'auto-nettoyage et de guérison pour les conteneurs inutilisés et insalubres
+
+    • Exécute le script docker-diagnose pour informer le personnel de support de docker si un problème est rencontré dans le rapport de bogue
+
+    • Prend en charge les applications et les micro-services traditionnels
 ## Bibliographie
