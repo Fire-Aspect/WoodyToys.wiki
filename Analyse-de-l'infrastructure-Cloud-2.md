@@ -36,7 +36,7 @@ Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation 
 
    - ### Justification du choix posé
 
-je choisis le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts  pour la développement durable et  parce que l’utilisation de CaaS permet à une organisation de ne payer que les services utilisés, tels que l’équilibrage des charges, la planification et les instances de calcul. Le CaaS peut également aider les clients à réduire les coûts d’infrastructure, de licences logicielles et d’exploitation.
+Le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts  pour la développement durable et  parce que l’utilisation de CaaS permet à une organisation de ne payer que les services utilisés, tels que l’équilibrage des charges, la planification et les instances de calcul. Le CaaS peut également aider les clients à réduire les coûts d’infrastructure, de licences logicielles et d’exploitation.
 
    - ### Traduction du choix d'architecture en schéma réseau
 
