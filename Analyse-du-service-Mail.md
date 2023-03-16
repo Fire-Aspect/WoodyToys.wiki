@@ -29,6 +29,13 @@ Il faut donc :
 
    - ### Discussion des alternatives possibles
 
+**Gestion des entités utilisateurs :**
+1. Base de données : les informations sur les utilisateurs et leurs comptes sont stockées dans une base de données.
+2. Annuaire OpenLDAP : utilise le protocole LDAP et permet de centraliser la gestion des comptes utilisateurs et des groupes (open source).
+3. Active Directory : service de gestion d'identité, permet également de centraliser la gestion des comptes utilisateurs et des groupes (propriétaire - Windows).
+4. Services Cloud : les fonctionnalités de gestion d'utilisateurs et de groupe se retrouvent directement sur le service cloud (AWS par exemple).
+
+**Stockage des boites mails :**
 
 
    - ### Justification du choix posé
