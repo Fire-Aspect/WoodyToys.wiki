@@ -15,7 +15,7 @@
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud#bibliographie)
 
-4bis. [Analyse de l'infrastructure Cloud](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2)
+4bis. [Analyse de l'infrastructure Cloud 2](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2)
    - [Identification des besoins fonctionnels](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-besoins-fonctionnels-pour-lh%C3%A9bergement-des-containers)
    - [Identification des besoins techniques](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-besoins-techniques-d%C3%A9coulant-de-l%C3%A9tape-pr%C3%A9c%C3%A9dente)
    - [Identification des choix architecturaux](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-choix-architecturaux-%C3%A0-poser)
