@@ -45,6 +45,12 @@ je choisis le Caas grâce à sa flexibilité de l’entreprise et la réduction 
 
    - ### Détermination des critères de choix en regard des besoins
 
+    • De bonnes vitesses de transfert.
+    • Une synchronisation sur les différents appareils.
+    • Un stockage en ligne fiable et sécurisé.
+    • Une compatibilité .
+    • Des fonctionnalités de partage rapides et simples.
+    • La sécurité.
 
    - ### Identification des solutions possibles
 #### AZURE : 
