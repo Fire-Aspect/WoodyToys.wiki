@@ -15,14 +15,13 @@
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud#bibliographie)
 
-4bis. [Analyse de l'infrastructure Cloud 2](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2)
+4/bis. [Analyse de l'infrastructure Cloud 2](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2)
    - [Identification des besoins fonctionnels](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-besoins-fonctionnels-pour-lh%C3%A9bergement-des-containers)
    - [Identification des besoins techniques](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-besoins-techniques-d%C3%A9coulant-de-l%C3%A9tape-pr%C3%A9c%C3%A9dente)
    - [Identification des choix architecturaux](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#identification-des-choix-architecturaux-%C3%A0-poser)
    - [Choix des solutions d'hébergement](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#choix-des-solutions-dh%C3%A9bergement)
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-l'infrastructure-Cloud-2#bibliographie)
-
 5. [Analyse du service Web](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Web)
    - [Identification des fonctionnalités & demandes](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Web#identification-des-fonctionnalit%C3%A9s-et-demandes-li%C3%A9e-au-service)
    - [Identification des besoins techniques](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Web#identification-des-besoins-techniques-d%C3%A9coulant-de-l%C3%A9tape-pr%C3%A9c%C3%A9dente)
