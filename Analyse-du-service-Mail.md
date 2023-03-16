@@ -57,7 +57,7 @@ Notre solution présente également un dernier avantage, étant une base de donn
 
 **Stockage des boites mails :**
 
-En ce qui concerne le stockage des boites mails, nous avons choisi de nous diriger vers la solution de stockage hybride [6].
+En ce qui concerne le stockage des boites mails, nous avons choisi de nous diriger vers la solution de stockage hybride **[6]**.
 
 La première solution - celle du stockage local - a vite été écartée pour des raisons évidentes de stockage des différents devices : on ne peut imposer aux employés de stocker toute leur boite mail sur leur téléphone ou ordinateur personnel !
 
@@ -74,9 +74,29 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 
    - ### Détermination des critères de choix en regard des demandes du client
 
+
+
    - ### Identification des solutions possibles
 
-   - ### Classification des solutions identifiées en regard des critères
+      - Apache James
+      - Dovecot
+      - IBM Lotus Domino
+      - Microsoft Exchange Server
+      - Postfix
+      - Sendmail
+      - Zimbra
+
+   - ### Classification des solutions identifiées en regard des critères [7]
+
+|   | Linux  | Windows  |  MacOS | SMTP  | POP3  | IMAP  |  IPv6 |  SSL | Database _(authentification)_ | LDAP _(authentification)_  | License |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Apache James | X | X | X | X | X | X | ? | X | X | X | Open Source |  
+| Dovecot | X |  | X | X | X | X | X | X | X | X | Open Source |   
+| IBM Lotus Domino | X | X |   | X | X | X | X | X | X | X | Propriétaire |   
+| Microsoft Exchange Server |  | X |  | X | X | X | X | X |  | X | Propriétaire |   
+| Postfix | X |   | X | X |   |   | X | X | X | X | Open Source |   
+| Sendmail | X |   | X | X |   |   | X | X | X | X | Open Source |   
+| Zimbra | X |   | X | X | X | X | X | X | X | X | Mix (dépend de la version) |   
 
    - ### Présentation du choix et justification de la solution sélectionnée
 
@@ -92,3 +112,4 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 - [4] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Comment est-il possible de déployer active directory dans un conteneur alors qu'il fonctionne sur l'OS Windows et non Linux ?"
 - [5] Eni, https://www.editions-eni.fr/open/mediabook.aspx?idR=30dc1ab9d100d7e8d8b444e514276836, consulté le 15/03/2023 
 - [6] Microsoft, https://www.microsoft.com/fr-be/microsoft-365/business-insights-ideas/resources/cloud-storage-vs-on-premises-servers, consulté le 15/03/2023
+- [7] Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_mail_servers, consulté le 15/03/2023
