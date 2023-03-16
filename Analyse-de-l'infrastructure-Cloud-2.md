@@ -50,7 +50,7 @@ je choisis le Caas grâce à sa flexibilité de l’entreprise et la réduction 
     • Un stockage en ligne fiable et sécurisé.
     • Une compatibilité .
     • Des fonctionnalités de partage rapides et simples.
-    • La sécurité.
+   
 
    - ### Identification des solutions possibles
 #### AZURE : 
