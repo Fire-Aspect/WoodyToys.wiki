@@ -39,6 +39,7 @@ Il faut donc :
 1. Stockage local sur le client : les emails sont stockés directement sur le device de l'utilisateur.
 2. Stockage sur le serveur de messagerie : les boites mails des utilisateurs sont stockés sur un serveur dédié (souvent géré par l'entreprise).
 3. Stockage sur un serveur de messagerie dans le cloud : idem qu'au dessus, sauf que le serveur est sur un cloud (géré par un fournisseur de services cloud).
+4. Stockage hybride : solution mêlant plusieurs des solutions ci-dessus. Par exemple la seconde et la troisième.
 
    - ### Justification du choix posé
 
@@ -55,6 +56,16 @@ Le choix a été moins évident entre la solution DB et l'annuaire OpenLDAP. En 
 Notre solution présente également un dernier avantage, étant une base de données spéciale "annuaire" son accès en lecture est optimisé et permet de ce fait de plus grande performance. Cela est rendu possible au fait que les données utilisateurs sont assez persistantes et sont peu sujettes à des modifications en écriture **[5]**.
 
 **Stockage des boites mails :**
+
+En ce qui concerne le stockage des boites mails, nous avons choisi de nous diriger vers la solution de stockage hybride.
+
+La première solution - celle du stockage local - a vite été écartée pour des raisons évidentes de stockage des différents devices : on ne peut imposer aux employés de stocker toute leur boite mail sur leur téléphone ou ordinateur personnel !
+
+Les solutions 2 et 3 - celles du stockage sur serveur dédié et du serveur cloud - sont toutes les deux intéressantes et c'est pour quoi nous nous sommes dirigés vers la solution hybride.
+
+En effet, la combinaison d'un stockage sur un serveur dédié et sa synchronisation avec un stockage dans le cloud, permet une très grande disponibilité du service. Les utilisateurs peuvent accéder à leurs emails en utilisant un client configuré pour accéder au serveur de messagerie de l'entreprise via le réseau intranet, tout en ayant également accès à leurs emails à distance via un client configuré pour accéder au serveur de messagerie cloud.
+
+C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne la demande de pouvoir avoir accès à ses mails professionnels depuis n'importe quel endroit tout en garantissant au système d'être toujours fonctionnel en cas d'absence de connexion internet ou de panne de l'un des deux serveurs (pour le cas où c'est le serveur intranet qui est en panne. Si c'est le serveur cloud qui est en panne, seuls les employés présents sur place peuvent toujours profiter du service via le serveur intranet.)
 
    - ### Traduction du choix d'architecture en schéma réseau
 
