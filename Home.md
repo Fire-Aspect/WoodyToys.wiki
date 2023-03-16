@@ -7,6 +7,7 @@ Nom                        | Pseudo Github
 Iglesias Carlos            | iglesias1602
 Saucez Désiré              | Desirtouan
 Moens Pennewaert Antoine   | Fire-Aspect
+Marwa Chennaoui            | marwa522
 
 ## Description du projet
 
