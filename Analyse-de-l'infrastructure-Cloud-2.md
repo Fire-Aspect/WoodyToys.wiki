@@ -5,9 +5,22 @@ _Groupe_   | _Auteur_
 
 ## Identification des besoins fonctionnels pour l'hébergement des containers
 
+L’entreprise souhaite une délocalisation de ses services DNS, Web et mail dans le Cloud en proposant une solution d’hébergement qui conviennent au besoin:
+
 ## Identification des besoins techniques découlant de l'étape précédente
 
+- Un cloud doit héberger toutes les services de l'entreprises et sera exploitée par plusieurs types d’utilisateurs c'est pour ça il doit contenir deux parties:
+
+ ¤ une privé pour les employés de l’entreprise et les utilisateurs des services internes.
+
+ ¤ l'autre public pour les Les clients de l’entreprise.
+
+- l’intégration des critères "Développement Durable"  dans le choix effectué du cloud .
+
 ## Identification des choix architecturaux à poser
+
+Il existe plusieurs types de modèle de cloud computing tels que : 
+
    - ### Discussion des alternatives possibles
 
    - ### Justification du choix posé
