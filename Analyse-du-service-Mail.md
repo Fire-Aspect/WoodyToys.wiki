@@ -57,7 +57,7 @@ Notre solution présente également un dernier avantage, étant une base de donn
 
 **Stockage des boites mails :**
 
-En ce qui concerne le stockage des boites mails, nous avons choisi de nous diriger vers la solution de stockage hybride.
+En ce qui concerne le stockage des boites mails, nous avons choisi de nous diriger vers la solution de stockage hybride [6].
 
 La première solution - celle du stockage local - a vite été écartée pour des raisons évidentes de stockage des différents devices : on ne peut imposer aux employés de stocker toute leur boite mail sur leur téléphone ou ordinateur personnel !
 
@@ -91,3 +91,4 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 - [3] K. Lake, https://jumpcloud.com/fr/blog/difference-between-ldap-openldap-active-directory, 04/08/2022, consulté le 15/03/2023
 - [4] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Comment est-il possible de déployer active directory dans un conteneur alors qu'il fonctionne sur l'OS Windows et non Linux ?"
 - [5] Eni, https://www.editions-eni.fr/open/mediabook.aspx?idR=30dc1ab9d100d7e8d8b444e514276836, consulté le 15/03/2023 
+- [6] Microsoft, https://www.microsoft.com/fr-be/microsoft-365/business-insights-ideas/resources/cloud-storage-vs-on-premises-servers, consulté le 15/03/2023
