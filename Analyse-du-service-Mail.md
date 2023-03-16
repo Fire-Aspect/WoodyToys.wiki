@@ -35,22 +35,26 @@ Il faut donc :
 3. Active Directory : service de gestion d'identité, permet également de centraliser la gestion des comptes utilisateurs et des groupes (propriétaire - Windows).
 4. Services Cloud : les fonctionnalités de gestion d'utilisateurs et de groupe se retrouvent directement sur le service cloud (AWS par exemple).
 
-**Stockage des boites mails :**
-
+**Stockage des boites mails [2] :**
+1. Stockage local sur le client : les emails sont stockés directement sur le device de l'utilisateur.
+2. Stockage sur le serveur de messagerie : les boites mails des utilisateurs sont stockés sur un serveur dédié (souvent géré par l'entreprise).
+3. Stockage sur un serveur de messagerie dans le cloud : idem qu'au dessus, sauf que le serveur est sur un cloud (géré par un fournisseur de services cloud).
 
    - ### Justification du choix posé
 
 **Gestion des entités utilisateurs :**
 
-En ce qui concerne la gestion des entités utilisateurs, nous avons choisis de nous diriger vers la solution d'annuaire OpenLDAP **[2]**.
+En ce qui concerne la gestion des entités utilisateurs, nous avons choisis de nous diriger vers la solution d'annuaire OpenLDAP **[3]**.
 
-En effet, pour commencer, sur les quatre possibilités, l'une d'entre-elle s'est vue directement écartée : Active Directory. Cette solution est principalement adaptée aux systèmes d'exploitation Windows **[3]**. Or le cahier des charges du projet nous demande de proposer une solution finale qui repose sur de la conteneurisation des services basée sur le système d'exploitation Linux. Il existe cependant des conteneurs Windows qui pourraient permettre la conteneurisation des fonctionnalités d'Active Directory, mais par soucis de non compatibilité avec les conteneurs Linux, cette solution reste non viable.
+En effet, pour commencer, sur les quatre possibilités, l'une d'entre-elle s'est vue directement écartée : Active Directory. Cette solution est principalement adaptée aux systèmes d'exploitation Windows **[4]**. Or le cahier des charges du projet nous demande de proposer une solution finale qui repose sur de la conteneurisation des services basée sur le système d'exploitation Linux. Il existe cependant des conteneurs Windows qui pourraient permettre la conteneurisation des fonctionnalités d'Active Directory, mais par soucis de non compatibilité avec les conteneurs Linux, cette solution reste non viable.
 
 Les services cloud ont été la seconde solution écartée. Il est vrai que cette solution aurait apportée une certaine facilité de déploiement et de gestion - ainsi qu'une adaptation plus aisée en cas de croissement important du nombre d'utilisateurs dans l'entreprise. Néanmoins, elle crée une forte dépendance au fournisseur de services d'un point de vue disponibilité, sécurité et confidentialité. Notamment en cas de panne ou de violation de sécurité par exemple, il s'agit tout de même des données des utilisateurs (dont leurs mots de passe). De plus, il n'est pas toujours si évident de procéder à une migration des données qui sont hébergées directement sur un cloud. Or, rappelons-le, le cdc nous demande justement de procéder à une infrastructure de conteneurisation dans le but de faciliter au maximum la migration.
 
 Le choix a été moins évident entre la solution DB et l'annuaire OpenLDAP. En effet toutes deux présentent des critères de sélection assez similaires que ce soit d'un point de vue performance, fonctionnant sous Linux, pouvant être conteneurisées, présentant des coûts très faibles (voir gratuits). Le critère permettant sans doute de les départager semble être le nombre d'utilisateurs dont il faut effectuer la gestion. Utiliser une base de données permet une meilleure gestion d'un très grand nombre d'utilisateurs tandis que l'annuaire OpenLDAP semble être plus adapté aux petites et moyennes entreprises (ce qui est donc le cas de WoodyToys).
 
-Notre solution présente également un dernier avantage, étant une base de données spéciale "annuaire" son accès en lecture est optimisé et permet de ce fait de plus grande performance. Cela est rendu possible au fait que les données utilisateurs sont assez persistantes et sont peu sujettes à des modifications en écriture **[4]**.
+Notre solution présente également un dernier avantage, étant une base de données spéciale "annuaire" son accès en lecture est optimisé et permet de ce fait de plus grande performance. Cela est rendu possible au fait que les données utilisateurs sont assez persistantes et sont peu sujettes à des modifications en écriture **[5]**.
+
+**Stockage des boites mails :**
 
    - ### Traduction du choix d'architecture en schéma réseau
 
@@ -71,7 +75,8 @@ Notre solution présente également un dernier avantage, étant une base de donn
 
 ## Bibliographie
 
-- [1] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Cite-moi les solutions principales pour la gestion des entités utilisateurs dans le cadre d'un service mail" 
-- [2] K. Lake, https://jumpcloud.com/fr/blog/difference-between-ldap-openldap-active-directory, 04/08/2022, consulté le 15/03/2023
-- [3] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Comment est-il possible de déployer active directory dans un conteneur alors qu'il fonctionne sur l'OS Windows et non Linux ?"
-- [4] Eni, https://www.editions-eni.fr/open/mediabook.aspx?idR=30dc1ab9d100d7e8d8b444e514276836, consulté le 15/03/2023 
+- [1] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Cite-moi les solutions principales pour la gestion des entités utilisateurs dans le cadre d'un service mail"
+- [2] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Cite-moi les solutions principales pour le stockage des boites mails dans le cadre d'un service mail "
+- [3] K. Lake, https://jumpcloud.com/fr/blog/difference-between-ldap-openldap-active-directory, 04/08/2022, consulté le 15/03/2023
+- [4] ChatGPT, https://chat.openai.com/, consulté le 15/03/2023 avec le prompt "Comment est-il possible de déployer active directory dans un conteneur alors qu'il fonctionne sur l'OS Windows et non Linux ?"
+- [5] Eni, https://www.editions-eni.fr/open/mediabook.aspx?idR=30dc1ab9d100d7e8d8b444e514276836, consulté le 15/03/2023 
