@@ -19,9 +19,20 @@ L’entreprise souhaite une délocalisation de ses services DNS, Web et mail dan
 
 ## Identification des choix architecturaux à poser
 
+   - ### Discussion des alternatives possibles
 Il existe plusieurs types de modèle de cloud computing tels que : 
 
-   - ### Discussion des alternatives possibles
+#### Infrastructure en tant que service (Infrastructure as a Service, IaaS):
+L'infrastructure en tant que service (IaaS) contient les blocs de construction fondamentaux de l'informatique dans le cloud et donne habituellement accès à des fonctionnalités de mise en réseau, à des ordinateurs (virtuels ou sur du matériel dédié) et à de l'espace de stockage de données.
+
+#### Plate-forme en tant que service (PaaS)
+Grâce au service PaaS, les entreprises n'ont plus besoin de gérer l'infrastructure sous-jacente (en règle générale, le matériel et les systèmes d'exploitation) et vous pouvez vous concentrer sur le déploiement et la gestion de vos applications. Vous êtes ainsi plus efficace, car vous n'avez pas à vous soucier de l'approvisionnement des ressources, de la planification des capacités, de la maintenance logicielle, de l'application de correctifs ou de toute autre charge indifférenciée liée à l'exécution de votre application.
+
+#### Conteneurs as-a-service (CaaS)
+
+Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation basé sur le cloud qui donne aux entreprises le moyen de gérer leurs applications virtualisées, leurs clusters et leurs  afin de faciliter et d’accélérer les déploiements.
+
+
 
    - ### Justification du choix posé
 
