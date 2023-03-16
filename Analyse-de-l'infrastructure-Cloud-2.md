@@ -53,7 +53,7 @@ Le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts 
    
 
    - ### Identification des solutions possibles
-#### AZURE : 
+#### Microsoft AZURE : 
 
 Azure est la plateforme de cloud computing la plus puissante et la plus conviviale. De nombreuses organisations migrent vers cette plateforme en raison de sa facilité d’utilisation et de ses résultats rapides. Si vous êtes un administrateur Windows, vous pouvez utiliser Azure sans apprendre quoi que ce soit de nouveau, car il ne nécessite aucune nouvelle installation. Vous pouvez intégrer le serveur Windows aux instances en cloud pour créer des environnements hybrides. Azure fournit des outils merveilleux tels que la base de données SQL, Active Directory, etc. selon les besoins de l’utilisateur.
 
