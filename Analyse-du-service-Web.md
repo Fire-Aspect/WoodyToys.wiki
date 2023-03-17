@@ -8,22 +8,23 @@ _Groupe_   | _Auteur_
 - Site vitrine statique publique.
 - Site b2b dynamique pour revendeurs.
 - Site dynamique de gestion interne non publique.
+- Solution sécurisé dans ses transactions.
 - Solution dans une démarche de développement durable.
 
 ## Identification des besoins techniques découlant de l'étape précédente
 
-- Un serveur web hébergeant les sites.
-- Un site vitrine statique en HTML/CSS.
-- Un site b2b dynamique pour les revendeurs en PHP/MySQL.
-- Un site intranet dynamique pour les employés en PHP/MySQL.
-- Une base de données.
+- Un ou plusieurs serveur web pouvant héberger les sites : l'entrepise possède 3 sites que l'on va devoir héberger.
+- Peut comprendre le PHP, l'HTML et CSS : le site statique est fait en html/css , et les sites dynamique en PHP.
+- Permet de la communication avec une base de donnée MySQL : les 2 sites dynamique doivent pouvoir communiquer avec une base de donnée en MySQL.
+- Permet d'intégrer de la sécurité : la sécurité est de mise car on va communiquer avec le publique et la base de donnée, on doit donc avoir des moyens efficace de chiffrer les transaction et restreindre les accès aux différent service du web et de la base de donnée.
 
 ## Identification des choix architecturaux à poser
 
+Pour de ce qui est de l'architecture, nous devons identifier comment disposer notre infrastructure web 
    - ### Discussion des alternatives possibles
-        - 1 seul serveur web en DMZ pour héberger les 3 sites et la db
-        - 1 serveur web en DMZ hébergeant les sites publiques et 1 serveur web en interne pour héberger le site intranet et 1 serveur pour la db
-        - 3 serveurs web pour chacun des sites et 1 autre pour la db
+        - 1 seul serveur web en DMZ pour héberger les 3 sites
+        - 1 serveur web en DMZ hébergeant les sites publiques et 1 serveur web en interne pour héberger le site intranet
+        - 3 serveurs web pour chacun des sites
 
    - ### Justification du choix posé
         - Avoir le sites pour les internes et la db possiblement disponible pour le publique n'est pas sécurisé, mais un serveur pour chaque sites n'est pas nécessaires, nous préférerons une séparation entre les sites publiques et internes avec 2 serveurs, un dans la DMZ avec les sites publiques et un autre dans l'intranet de l'entreprise, la db serra aussi dans l'intranet mais dans une zone séparée pour que l'on puisse d'un coté empêcher un maximum de problèmes de sécurité venant du public et d'un autre coté limiter les ressources accessible par la trusted zone.  
