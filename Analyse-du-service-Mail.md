@@ -72,9 +72,14 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 
 ## Choix des solutions logicielles
 
-   - ### Détermination des critères de choix en regard des demandes du client
+   - ### Détermination des critères de choix en regard des demandes du client et du choix d'architecture
 
-
+      - Peut être conteneurisé sous Linux
+      - Supporte les trois protocoles liés à l'envoi et à la réception de mail
+      - Supporte l'IPv6 (optionnel)
+      - Supporte la sécurité SSL (optionnel)
+      - Permet une authentification via un annuaire LDAP (en lien avec le choix d'architecture)
+      - Open Source (généralement plus durable d'un point de vue environnement et coûts moindres pour l'entreprise)
 
    - ### Identification des solutions possibles
 
@@ -100,9 +105,27 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 
    - ### Présentation du choix et justification de la solution sélectionnée
 
+Pour la solution logicielle, le choix se tourne vers Zimbra dans sa version open source **[8]**.
+
+En effet, Zimbra étant développé pour être implémenté sous Linux, il sera facile de le conteneuriser et de le rendre compatible avec le reste des services mis en place. Il intègre directement le MTA et n'a pas besoin de combiner deux solutions différentes pour la mise en place du service de messagerie, prenant en charge les 3 protocoles nécessaires pour un service de messagerie : SMTP pour le transfert entre les serveurs de messagerie et POP3 ou IMAP pour la récupération et l'accès aux courriers électroniques par les utilisateurs. 
+
+Pour la gestion des entités utilisateurs justement, il est autant compatible avec une base de données qu'avec un serveur jouant le rôle d'annuaire LDAP, ce qui rentre parfaitement dans l'architecture choisie plus haut.
+
+On peut sans problème accéder à ses emails via un client de messagerie tel que Outlook, Apple Mail ou ThunderBird par exemple, ce qui respecte la demande du client.
 
 ## Synthèse de la solution finale et de son architecture
+     
+**Infrastructure de base :**
+L'infrastructure de base comprendrait un serveur de messagerie Zimbra installé sur un serveur local, ainsi qu'un annuaire LDAP pour la gestion des utilisateurs et l'authentification. Le serveur de messagerie Zimbra serait configuré pour utiliser l'annuaire LDAP pour l'authentification des utilisateurs.
 
+**Stockage hybride :**
+Pour le stockage des boîtes aux lettres des utilisateurs, une solution hybride serait mise en place. Les boîtes aux lettres seraient stockées localement sur le serveur de messagerie Zimbra, mais seraient également synchronisées avec une solution de stockage cloud. Cette solution de stockage cloud fournirait une redondance de données pour les boîtes aux lettres des utilisateurs, assurant ainsi une haute disponibilité et une récupération en cas de panne de matériel.
+
+**Gestion des utilisateurs :**
+La gestion des utilisateurs serait effectuée via l'annuaire LDAP, qui stockerait les informations des utilisateurs, telles que les noms d'utilisateur, les mots de passe, les adresses e-mail et les quotas de stockage. Les administrateurs système pourraient utiliser l'interface d'administration de Zimbra pour gérer les comptes d'utilisateurs et définir des quotas de stockage.
+
+**Sécurité :**
+La sécurité serait une priorité pour le service de messagerie de l'entreprise. Les communications entre le client de messagerie de l'utilisateur et le serveur de messagerie Zimbra seraient cryptées à l'aide de certificats SSL, garantissant ainsi que les données des utilisateurs ne sont pas interceptées ou compromises en transit. En outre, des règles de pare-feu seraient mises en place pour restreindre l'accès aux ports SMTP, IMAP et POP3, assurant ainsi que seuls les utilisateurs autorisés ont accès au serveur de messagerie.
 
 ## Bibliographie
 
@@ -113,3 +136,4 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 - [5] Eni, https://www.editions-eni.fr/open/mediabook.aspx?idR=30dc1ab9d100d7e8d8b444e514276836, consulté le 15/03/2023 
 - [6] Microsoft, https://www.microsoft.com/fr-be/microsoft-365/business-insights-ideas/resources/cloud-storage-vs-on-premises-servers, consulté le 15/03/2023
 - [7] Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_mail_servers, consulté le 15/03/2023
+- [8] NetForChoice, https://www.netforchoice.com/blog/zimbra-for-small-business/,  consulté le 15/03/2023
