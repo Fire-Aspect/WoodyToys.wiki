@@ -8,4 +8,4 @@ _Groupe_   | _Auteurs_
 
 ## Description et motivation
 
-Toute l'infrastructure est héberger sur un serveur cloud AWS, ensuite on aura différents réseaux bridge avec leurs conteneurs respectif.
+Toute l'infrastructure est hébergée sur un serveur cloud AWS.  On aura ensuite différents réseaux bridge avec leurs conteneurs respectifs.
