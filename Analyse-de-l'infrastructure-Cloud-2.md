@@ -53,6 +53,22 @@ Le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts 
    
 
    - ### Identification des solutions possibles
+
+- Microsoft AZURE.
+- AWS.
+- Pcloud.
+- Google Drive.
+- OneDrive.
+
+   - ### Classification des solutions identifiées en regard des critères
+
+- Microsoft AZURE .
+- AWS.
+- Pcloud.
+- OneDrive.
+- Google Drive.
+
+   - ### Présentation du choix et justification de la solution sélectionnée
 #### Microsoft AZURE : 
 
 Azure est la plateforme de cloud computing la plus puissante et la plus conviviale. De nombreuses organisations migrent vers cette plateforme en raison de sa facilité d’utilisation et de ses résultats rapides. Si vous êtes un administrateur Windows, vous pouvez utiliser Azure sans apprendre quoi que ce soit de nouveau, car il ne nécessite aucune nouvelle installation. Vous pouvez intégrer le serveur Windows aux instances en cloud pour créer des environnements hybrides. Azure fournit des outils merveilleux tels que la base de données SQL, Active Directory, etc. selon les besoins de l’utilisateur.
@@ -76,10 +92,6 @@ Google Drive constitue actuellement l’épicentre des différents services de G
 Le compte basique OneDrive offre 5Go de stockage gratuit. Un abonnement à Office 365 permet de bénéficier d’un espace de 1To.
 
 Ce service utilise le design Modern UI de Microsoft. Les lignes sont nettes, l’interface épurée. L’utilisateur peut choisir entre un système de tri par boîtes ou une arborescence plus traditionnelle. Les fichiers et dossiers peuvent être créés sur le web, y compris les formats Office et OneNote grâce à l’intégration d’Office Online.
-
-   - ### Classification des solutions identifiées en regard des critères
-
-   - ### Présentation du choix et justification de la solution sélectionnée
 
 ## Synthèse de la solution finale et de son architecture
 
