@@ -69,6 +69,7 @@ C'est parfaitement ce qui rempli nos besoins, étant donné que le cdc mentionne
 
    - ### Traduction du choix d'architecture en schéma réseau
 
+![Mail Network Diagram](https://user-images.githubusercontent.com/16897042/225782510-2afa750d-73cc-4f14-82e0-ade1feb46b8c.png)
 
 ## Choix des solutions logicielles
 
