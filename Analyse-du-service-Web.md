@@ -63,6 +63,6 @@ _Groupe_   | _Auteur_
 
 
 ## Bibliographie
-  - [Top des logiciels serveur](https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux) 
-  - ChatGPT pour aider avec le choix de la solution logiciel.
-  - [Meilleurs logiciel serveur Linux](https://cloud7.news/hosting/open-source-web-servers-linux/) 
+  - Will M., (13/7/2022). Best web servers for windows and linux. https://www.elegantthemes.com/blog/wordpress/best-web-servers-for-windows-and-linux 
+  - ChatGPT version 3 pour aider avec le choix de la solution logiciel. https://chat.openai.com/chat
+  - Erdem Y., (2/1/2023). 7 Best Web (HTTP) Servers for Linux of 2023. https://cloud7.news/hosting/open-source-web-servers-linux/
