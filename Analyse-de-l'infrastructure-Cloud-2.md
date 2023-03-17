@@ -65,8 +65,8 @@ Le Caas grâce à sa flexibilité de l’entreprise et la réduction des coûts 
 - Microsoft AZURE .
 - AWS.
 - Pcloud.
-- OneDrive.
 - Google Drive.
+- OneDrive.
 
    - ### Présentation du choix et justification de la solution sélectionnée
 #### Microsoft AZURE : 
