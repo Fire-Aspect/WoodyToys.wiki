@@ -45,6 +45,5 @@
     - [Identification des contre-mesures](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#identification-des-contre-mesures)
     - [La mise en place des contre-mesures](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#la-mise-en-place-des-contre-mesures)
     - [Documentation des risques résiduels](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#documentation-des-risques-résiduels)
-    - [Choix des solutions logicielles](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#choix-des-solutions-logicielles)
-12. [Analyse de sécurité DB](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-DB)
+  12. [Analyse de sécurité DB](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-DB)
 13. [Analyse de sécurité Cloud](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-Cloud)
