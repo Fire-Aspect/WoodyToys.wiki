@@ -35,4 +35,4 @@
    - [Choix des solutions logicielles](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#choix-des-solutions-logicielles)
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#bibliographie)
-8. [Analyse de sécurité DNS](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse de sécurité DNS)
+8. [Analyse de sécurité DNS](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-DNS)
