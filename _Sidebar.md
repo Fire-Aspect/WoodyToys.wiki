@@ -36,3 +36,8 @@
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#bibliographie)
 8. [Analyse de sécurité DNS](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-DNS)
+9. [Analyse de sécurité service Web](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-service-Web)
+10. [Analyse de sécurité SOA](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-SOA)
+11. [Analyse de sécurité service Mail](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-service-Mail)
+12. [Analyse de sécurité DB](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-DB)
+13. [Analyse de sécurité Cloud](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-de-sécurité-Cloud)
