@@ -1,4 +1,5 @@
 ## Identification des biens à protéger 
+***
 
 #### Enregistrements SOA :
 - Les enregistrements SOA eux-mêmes sont un bien précieux. Ils contiennent des informations essentielles pour le fonctionnement de la zone DNS, comme le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. Si ces enregistrements sont modifiés de manière non autorisée, cela pourrait causer des problèmes de fonctionnement du DNS.
