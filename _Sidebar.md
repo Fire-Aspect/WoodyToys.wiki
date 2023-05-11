@@ -35,7 +35,7 @@
    - [Choix des solutions logicielles](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#choix-des-solutions-logicielles)
    - [Synthèse de la solution finale](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#synth%C3%A8se-de-la-solution-finale-et-de-son-architecture)
    - [Bibliographie](https://github.com/Fire-Aspect/WoodyToys/wiki/Analyse-du-service-Mail#bibliographie)
-8. [Documentation intranet](https://github.com/Fire-Aspect/WoodyToys/wiki/Documentation-intranet)
+8. [Documentation de Projet](https://github.com/Fire-Aspect/WoodyToys/wiki/Documentation-intranet)
     - [DNS](https://github.com/Fire-Aspect/WoodyToys/wiki/DNS#DNS)
     - [SOA](https://github.com/Fire-Aspect/WoodyToys/wiki/SOA#SOA)
     - [Service web](https://github.com/Fire-Aspect/WoodyToys/wiki/Service-web#Service-Web)
