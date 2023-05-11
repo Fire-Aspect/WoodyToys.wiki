@@ -60,6 +60,33 @@
 
 ## Identification des contre-mesures
 
+### Accès non autorisé ou modification de l'enregistrement SOA
+
+- Utiliser des mesures de sécurité robustes pour protéger les informations d'identification de l'enregistrement SOA, telles que des mots de passe forts et des politiques d'accès strictes.
+- Limiter les privilèges d'accès aux personnes autorisées et mettez en place des mécanismes de contrôle d'accès.
+- Surveiller et analyser les logs d'activité pour détecter les tentatives d'accès non autorisé ou de modification de l'enregistrement SOA.
+- Mettre en œuvre des mécanismes de surveillance de l'intégrité des enregistrements SOA pour détecter les modifications non autorisées.
+
+### Vol ou utilisation abusive des informations d'identification de l'enregistrement SOA
+
+- Mettre en place des politiques de gestion des identités et des accès (IAM) solides pour contrôler l'accès aux informations d'identification de l'enregistrement SOA.
+- Utiliser des méthodes d'authentification forte, telles que l'authentification à deux facteurs, pour protéger les informations d'identification.
+- Réviser régulièrement les autorisations et révoquer les accès non nécessaires.
+- Surveiller les activités liées à l'enregistrement SOA et détecter les comportements suspects ou anormaux.
+
+### Exploitation de vulnérabilités logicielles dans l'enregistrement SOA
+
+- Maintenir le logiciel de gestion de la zone DNS et de l'enregistrement SOA à jour avec les derniers correctifs de sécurité.
+- Effectuer régulièrement des analyses de vulnérabilités et des tests de sécurité pour identifier et remédier aux faiblesses potentielles.
+-Mettre en place des mécanismes de surveillance des vulnérabilités pour être informé des nouvelles menaces ou des correctifs disponibles.
+
+### Perte ou corruption de l'enregistrement SOA
+
+- Effectuer des sauvegardes régulières de l'enregistrement SOA et de la zone DNS, en suivant les meilleures pratiques de sauvegarde et de restauration.
+- Stocker les sauvegardes dans des emplacements sécurisés, distincts du système DNS principal.
+- Mettre en place des mécanismes de surveillance pour détecter les éventuelles modifications non autorisées de l'enregistrement SOA ou de la zone DNS.
+- Etablir des procédures de restauration documentées et testerrégulièrement la restauration à partir des sauvegardes pour garantir leur efficacité.
+
 ## La mise en place des contre-mesures
 
 ## Documentation des risques résiduels
