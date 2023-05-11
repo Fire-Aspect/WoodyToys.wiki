@@ -110,3 +110,28 @@ Réviser régulièrement les autorisations accordées et révoquer les accès no
 - Tester régulièrement la restauration à partir des sauvegardes afin de s'assurer de l'efficacité et de la fiabilité des procédures de récupération.
 
 ## Documentation des risques résiduels
+
+#### Défauts de conception ou de configuration :
+
+- Risque résiduel : Malgré la mise en place de contre-mesures, des défauts de conception ou de configuration dans l'enregistrement SOA peuvent subsister, créant des vulnérabilités potentielles.
+- Impact potentiel : Ces défauts pourraient être exploités par des attaquants pour compromettre la sécurité de l'enregistrement SOA et du système DNS.
+
+#### Erreurs humaines :
+
+- Risque résiduel : Les erreurs humaines, telles que des erreurs de configuration ou de manipulation de l'enregistrement SOA, peuvent toujours se produire malgré les contre-mesures mises en place.
+- Impact potentiel : Les erreurs humaines peuvent entraîner des dysfonctionnements, des incohérences ou des pertes de données dans l'enregistrement SOA, ce qui pourrait affecter la stabilité et l'intégrité du système DNS.
+
+#### Menaces émergentes :
+
+- Risque résiduel : Les nouvelles menaces et les attaques émergentes qui n'ont pas été prises en compte dans l'analyse initiale des menaces pourraient survenir.
+- Impact potentiel : Ces menaces émergentes pourraient exploiter des vulnérabilités inconnues ou profiter de nouvelles techniques d'attaque pour compromettre la sécurité de l'enregistrement SOA.
+
+#### Dépendances externes :
+
+- Risque résiduel : Des dépendances externes telles que des fournisseurs de services DNS tiers ou des services cloud peuvent présenter des risques supplémentaires qui ne sont pas entièrement contrôlés par l'organisation.
+- Impact potentiel : Les vulnérabilités ou les défaillances au niveau des dépendances externes pourraient affecter la disponibilité, la confidentialité ou l'intégrité de l'enregistrement SOA et du système DNS.
+
+#### Évolution des technologies et des standards :
+
+- Risque résiduel : L'évolution des technologies et des normes dans le domaine du DNS peut introduire de nouveaux défis et risques de sécurité qui n'ont pas été envisagés lors de l'analyse initiale.
+- Impact potentiel : Les changements technologiques et les nouveaux standards pourraient exposer l'enregistrement SOA à de nouvelles vulnérabilités ou à des incompatibilités potentielles.
