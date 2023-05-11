@@ -50,6 +50,15 @@ L'enregistrement SOA peut être sujet à des pertes ou des corruptions en raison
 - Risque : Modéré
 - Impact potentiel : Perturbation du fonctionnement du DNS, perte de contrôle sur la zone DNS, nécessité de restaurer ou reconstruire l'enregistrement SOA.
 
+| Classification des menaces en fonction du risque |
+| Risque | Impact potentiel |
+|--------|-----------------|
+| **Accès non autorisé ou modification de l'enregistrement SOA** | Élevé | Perturbation du fonctionnement du DNS, corruption des informations de base de la zone, redirection du trafic vers des serveurs DNS malveillants. |
+| **Vol ou utilisation abusive des informations d'identification de l'enregistrement SOA** | Modéré à élevé | Accès non autorisé aux paramètres de configuration DNS, possibilité de modification non autorisée de la zone DNS, atteinte à l'intégrité des enregistrements SOA. |
+| **Exploitation de vulnérabilités logicielles dans l'enregistrement SOA** | Modéré | Exposition aux attaques, perturbation du fonctionnement du DNS, possibilité de compromettre l'intégrité de la zone DNS. |
+| **Perte ou corruption de l'enregistrement SOA** | Modéré | Perturbation du fonctionnement du DNS, perte de contrôle sur la zone DNS, nécessité de restaurer ou reconstruire l'enregistrement SOA. |
+
+
 ## Identification des contre-mesures
 
 #### Accès non autorisé ou modification de l'enregistrement SOA
