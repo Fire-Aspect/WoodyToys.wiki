@@ -38,6 +38,26 @@
 
 ## Classification des menaces en fonction du risque
 
+### Accès non autorisé ou modification de l'enregistrement SOA
+
+- Risque : Élevé
+- Impact potentiel : Perturbation du fonctionnement du DNS, corruption des informations de base de la zone, redirection du trafic vers des serveurs DNS malveillants.
+
+### Vol ou utilisation abusive des informations d'identification de l'enregistrement SOA
+
+- Risque : Modéré à élevé
+- Impact potentiel : Accès non autorisé aux paramètres de configuration DNS, possibilité de modification non autorisée de la zone DNS, atteinte à l'intégrité des enregistrements SOA.
+
+### Exploitation de vulnérabilités logicielles dans l'enregistrement SOA
+
+- Risque : Modéré
+- Impact potentiel : Exposition aux attaques, perturbation du fonctionnement du DNS, possibilité de compromettre l'intégrité de la zone DNS.
+
+### Perte ou corruption de l'enregistrement SOA
+
+- Risque : Modéré
+- Impact potentiel : Perturbation du fonctionnement du DNS, perte de contrôle sur la zone DNS, nécessité de restaurer ou reconstruire l'enregistrement SOA.
+
 ## Identification des contre-mesures
 
 ## La mise en place des contre-mesures
