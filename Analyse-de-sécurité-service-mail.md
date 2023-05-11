@@ -36,6 +36,22 @@ Les pannes de serveur : modéré
 
 ## Identification des contre-mesures
 
+Les contre-mesures d'un service de messagerie électronique peuvent inclure les éléments suivants:
+
+Authentification: les services de messagerie électronique peuvent utiliser des protocoles tels que SPF, DKIM et DMARC pour vérifier l'authenticité des courriels et empêcher les courriels frauduleux ou usurpés de parvenir à leur destination.
+
+- Cryptage: les services de messagerie électronique peuvent utiliser le cryptage des données pour protéger les courriels en transit contre l'interception et la lecture non autorisée.
+
+- Filtrage de spam: les services de messagerie électronique peuvent utiliser des filtres de spam pour bloquer les courriels indésirables ou malveillants avant qu'ils n'atteignent leur destination.
+
+- Gestion des listes noires: les services de messagerie électronique peuvent maintenir des listes noires de domaines ou d'adresses IP connues pour envoyer du spam ou du courrier indésirable, et bloquer les courriels provenant de ces sources.
+
+- Limite de la taille de la boîte de réception: les services de messagerie électronique peuvent limiter la taille de la boîte de réception de l'utilisateur pour éviter que les utilisateurs ne stockent de grandes quantités de courriels malveillants.
+
+- Mise à jour régulière des logiciels: les services de messagerie électronique doivent être régulièrement mis à jour pour protéger contre les vulnérabilités de sécurité connues.
+
+- Surveillance du trafic: les services de messagerie électronique peuvent surveiller le trafic pour détecter les activités suspectes ou malveillantes et prendre des mesures pour les arrêter.
+
 ## La mise en place des contre-mesures
 
 ## Documentation des risques résiduels
