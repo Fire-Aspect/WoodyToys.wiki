@@ -13,6 +13,25 @@
 
 ## Classification des menaces en fonction du risque
 
+### Menaces sur la confidentialité :
+
+L'hameçonnage (phishing) : élevé
+L'interception de message : élevé
+L'usurpation d'identité : élevé
+L'accès non autorisé au compte : élevé
+La divulgation d'informations sensibles : élevé
+
+### Menaces sur l'intégrité :
+
+Les virus et les logiciels malveillants : élevé
+La falsification de l'expéditeur : modéré
+La falsification du contenu : modéré
+Menaces sur la disponibilité :
+
+### Le spam : modéré
+Les attaques par déni de service (DDoS) : élevé
+Les pannes de serveur : modéré
+
 ## Identification des contre-mesures
 
 ## La mise en place des contre-mesures
