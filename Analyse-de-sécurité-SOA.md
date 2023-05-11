@@ -15,26 +15,17 @@
 
 ## Identification des menaces
 
-#### Accès non autorisé ou modification des enregistrements SOA : 
-- Si une personne non autorisée parvient à accéder à vos enregistrements SOA, elle pourrait les modifier pour causer des problèmes de fonctionnement du DNS ou rediriger le trafic vers des sites malveillants.
+#### Accès non autorisé ou modification de l'enregistrement SOA :
+L'accès non autorisé à l'enregistrement SOA peut entraîner des modifications indésirables de ses paramètres essentiels tels que le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. Les individus malveillants pourraient altérer ces informations vitales, ce qui perturberait le fonctionnement du DNS et pourrait rediriger le trafic vers des serveurs DNS malveillants. Pour atténuer cette menace, il est essentiel de mettre en place des mesures de sécurité robustes telles que des mots de passe forts, des politiques d'accès strictes et une surveillance régulière des activités liées à l'enregistrement SOA.
 
-#### Attaques par déni de service (DoS) : 
-- Une attaque par déni de service peut surcharger votre système DNS avec du trafic inutile, le rendant inopérant pour les utilisateurs légitimes. Une variante plus puissante est l'attaque par déni de service distribué (DDoS), où l'attaque provient de multiples sources.
+#### Vol ou utilisation abusive des informations d'identification de l'enregistrement SOA :
+Les informations d'identification de l'enregistrement SOA, qui permettent d'accéder et de modifier ses paramètres, peuvent être ciblées par des individus malveillants. Le vol ou l'utilisation abusive de ces informations peut entraîner des accès non autorisés aux paramètres de configuration DNS, des modifications indésirables de la zone DNS et une atteinte à l'intégrité des enregistrements SOA. Pour atténuer cette menace, il est recommandé de mettre en place des politiques de gestion des identités et des accès (IAM) solides, d'utiliser des méthodes d'authentification forte comme l'authentification à deux facteurs, et de réviser régulièrement les autorisations accordées pour éviter les abus.
 
-#### Attaques par empoisonnement de cache : 
-- Dans une attaque par empoisonnement de cache, un attaquant injecte de fausses informations dans le cache DNS d'un serveur, redirigeant les utilisateurs vers des sites malveillants lorsqu'ils tentent d'accéder à des sites légitimes.
+#### Exploitation de vulnérabilités logicielles dans l'enregistrement SOA :
+Les vulnérabilités logicielles présentes dans l'enregistrement SOA peuvent être exploitées par des individus malveillants pour compromettre sa sécurité. Ces vulnérabilités pourraient être utilisées pour exposer le système à des attaques, perturber le fonctionnement du DNS ou compromettre l'intégrité de la zone DNS. Afin de réduire cette menace, il est essentiel de maintenir à jour le logiciel de gestion de la zone DNS et de l'enregistrement SOA en appliquant les derniers correctifs de sécurité. De plus, il est recommandé d'effectuer régulièrement des analyses de vulnérabilités et des tests de sécurité pour identifier et remédier aux failles potentielles.
 
-#### Interception ou modification des données de trafic : 
-- Les attaquants peuvent tenter d'intercepter les données qui transitent par le système DNS, ou même de les modifier en cours de route. Cela pourrait permettre à un attaquant d'accéder à des informations sensibles ou de causer d'autres problèmes.
-
-#### Accès non autorisé à l'infrastructure : 
-- Si un attaquant parvient à accéder à votre infrastructure DNS, il pourrait causer des problèmes de disponibilité, modifier les paramètres de configuration, ou même installer des logiciels malveillants.
-
-#### Vol ou utilisation abusive des informations d'identification : 
-- Si des informations d'identification sont utilisées pour administrer le système DNS ou pour accéder à des services spécifiques, un attaquant pourrait essayer de les voler ou de les utiliser de manière abusive.
-
-#### Exploitation de vulnérabilités logicielles : 
-- Si le logiciel que vous utilisez pour votre système DNS a des vulnérabilités, un attaquant pourrait les exploiter pour causer des problèmes.
+#### Perte ou corruption de l'enregistrement SOA :
+L'enregistrement SOA peut être sujet à des pertes ou des corruptions en raison d'erreurs humaines, de pannes matérielles ou de catastrophes naturelles. Ces incidents pourraient entraîner une perturbation du fonctionnement du DNS, une perte de contrôle sur la zone DNS et nécessiter une restauration ou une reconstruction de l'enregistrement SOA. Pour atténuer cette menace, il est essentiel de mettre en place des stratégies de sauvegarde régulières de l'enregistrement SOA et de la zone DNS, en suivant les meilleures pratiques de sauvegarde et de restauration. Les sauvegardes doivent être stockées dans des emplacements sécurisés, distincts du système DNS principal, afin de prévenir toute perte de données en cas d'incident. Il est également recommandé de mettre en place des mécanismes de surveillance pour détecter les éventuelles modifications non autorisées de l'enregistrement SOA ou de la zone DNS, et d'établir des procédures documentées pour restaurer l'enregistrement SOA à partir des sauvegardes en cas de besoin.
 
 ## Classification des menaces en fonction du risque
 
