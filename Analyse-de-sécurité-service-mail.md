@@ -53,3 +53,9 @@ il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courri
 ### Sender Policy Framework
 
 ## Documentation des risques résiduels
+
+- Fuites de données : les employés peuvent accidentellement ou intentionnellement divulguer des informations sensibles par courrier électronique, telles que des informations de compte, des mots de passe et des informations financières. Ces fuites peuvent entraîner des pertes financières importantes pour l'organisation, ainsi que des atteintes à la réputation.
+
+- Risques de faille de sécurité : les services de messagerie électronique sont vulnérables aux failles de sécurité qui peuvent être exploitées pour accéder à des informations sensibles. Les risques de faille de sécurité peuvent être réduits en utilisant des pratiques de sécurité robustes telles que l'authentification à deux facteurs, l'utilisation de mots de passe forts, et en mettant à jour régulièrement les logiciels et les systèmes.
+
+- Vulnérabilités de la plateforme : les plates-formes de messagerie électronique peuvent être sujettes à des vulnérabilités, telles que des failles de sécurité, des erreurs de configuration et des bugs. Ces vulnérabilités peuvent être exploitées pour compromettre la sécurité du système et accéder à des informations sensibles.
