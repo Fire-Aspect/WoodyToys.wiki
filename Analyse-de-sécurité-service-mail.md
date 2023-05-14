@@ -24,12 +24,12 @@
 
 ## Classification des menaces en fonction du risque
 
- Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
- Phishing | Moyen | Fort | Elevé | Les mécanismes SPF, DKIM et DMARC.
- Spam | Faible | Moyen | Moyen | l'utilisation d'un filtre anti-spam.
- Malware | Moyen | Fort |  Elevé | l'utilisation d'un logiciel anti-virus. 
- Man-in-the-middle | Moyen | Fort | Elevé | Un cryptage de bout en bout.
- Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurité et l'utilisation de listes blanches.
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
+Phishing | Moyen | Fort | Elevé | Les mécanismes SPF, DKIM et DMARC.
+Spam | Faible | Moyen | Moyen | l'utilisation d'un filtre anti-spam.
+Malware | Moyen | Fort |  Elevé | l'utilisation d'un logiciel anti-virus. 
+Man-in-the-middle | Moyen | Fort | Elevé | Un cryptage de bout en bout.
+Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurité et l'utilisation de listes blanches.
 
 ## Identification des contre-mesures
 
