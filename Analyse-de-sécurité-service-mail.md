@@ -34,21 +34,17 @@ Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurit
 
 ## Identification des contre-mesures
 
-Les contre-mesures d'un service de messagerie électronique peuvent inclure les éléments suivants:
+- Phishing :
 
-Authentification: les services de messagerie électronique peuvent utiliser des protocoles tels que SPF, DKIM et DMARC pour vérifier l'authenticité des courriels et empêcher les courriels frauduleux ou usurpés de parvenir à leur destination.
+- Spam : Pour éviter le spam, il faut utiliser un filtre anti-spam pour trier et supprimer automatiquement les messages indésirables. il faut être  prudent lorsque vous donnez votre adresse électronique en ligne, et évitez de cliquer sur des liens ou de télécharger des pièces jointes provenant de sources inconnues.
 
-- Cryptage: les services de messagerie électronique peuvent utiliser le cryptage des données pour protéger les courriels en transit contre l'interception et la lecture non autorisée.
+- Logiciel Malveillant : Pour éviter les logiciels malveillants, il ni télécharger ni ouvrir des pièces jointes provenant de sources inconnues. il faut Utiliser toujours un logiciel anti-virus .
 
-- Filtrage de spam: les services de messagerie électronique peuvent utiliser des filtres de spam pour bloquer les courriels indésirables ou malveillants avant qu'ils n'atteignent leur destination.
+- Attaques de type "Man-in-the-Middle" : Pour éviter les attaques de type man-in-the-middle
 
-- Gestion des listes noires: les services de messagerie électronique peuvent maintenir des listes noires de domaines ou d'adresses IP connues pour envoyer du spam ou du courrier indésirable, et bloquer les courriels provenant de ces sources.
+il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courriels signés par un certificat numérique ou utilisant un cryptage de bout en bout.
 
-- Limite de la taille de la boîte de réception: les services de messagerie électronique peuvent limiter la taille de la boîte de réception de l'utilisateur pour éviter que les utilisateurs ne stockent de grandes quantités de courriels malveillants.
-
-- Mise à jour régulière des logiciels: les services de messagerie électronique doivent être régulièrement mis à jour pour protéger contre les vulnérabilités de sécurité connues.
-
-- Surveillance du trafic: les services de messagerie électronique peuvent surveiller le trafic pour détecter les activités suspectes ou malveillantes et prendre des mesures pour les arrêter.
+- Déni de service (DoS) : 
 
 ## La mise en place des contre-mesures
 
