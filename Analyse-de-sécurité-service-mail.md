@@ -1,3 +1,8 @@
+_Groupe_   | _Auteur_
+---------- | ----------
+2TM1-1     | Marwa Chennaoui
+
+
 ## Identification des biens à protéger 
 
 - Données de l'utilisateur : Les données des utilisateurs doivent être protégées, car elles peuvent contenir des informations sensibles telles que des noms, des adresses e-mail, des mots de passe, des numéros de sécurité sociale, des informations financières, etc.
