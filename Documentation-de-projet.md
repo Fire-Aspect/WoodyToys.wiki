@@ -14,7 +14,15 @@ Explication
 
 - dovecot.conf
 
-### Maintenance MAil:
+### Maintenance mail
+
+#### L'ajout d'un nouveau compte
+
+#### La mise à jour
+
+#### TroubleShooting
+
+#### Les erreurs fréquentes
 
 
 
