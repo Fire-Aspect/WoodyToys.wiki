@@ -11,6 +11,12 @@
 
 Explication 
 
+Ce Dockerfile crée une image qui est construite à partir de la dernière version d'Ubuntu. Ensuite, la variable d'environnement DEBIAN_FRONTEND est définie sur "noninteractive" pour éviter toute interaction utilisateur lors de l'installation des paquets. Les référentiels de paquets sont mis à jour, garantissant l'utilisation des versions les plus récentes.
+
+Ensuite, Postfix est installé sans les paquets recommandés pour réduire la taille finale de l'image. Deux utilisateurs, "user1" et "user2", sont ajoutés, chacun ayant un répertoire personnel. Cela permet de configurer des comptes de messagerie distincts pour les utilisateurs.
+
+Le fichier de configuration "main.cf" est copié dans le répertoire "/etc/postfix/" de l'image. Ce fichier est essentiel car il contient les paramètres de configuration spécifiques à Postfix, tels que les domaines acceptés et les restrictions de relais.
+
 ### Organisation des fichiers 
 
 #### main.cf
@@ -19,11 +25,7 @@ Explication
 
 Explication 
 
-Ce Dockerfile crée une image qui est construite à partir de la dernière version d'Ubuntu. Ensuite, la variable d'environnement DEBIAN_FRONTEND est définie sur "noninteractive" pour éviter toute interaction utilisateur lors de l'installation des paquets. Les référentiels de paquets sont mis à jour, garantissant l'utilisation des versions les plus récentes.
 
-Ensuite, Postfix est installé sans les paquets recommandés pour réduire la taille finale de l'image. Deux utilisateurs, "user1" et "user2", sont ajoutés, chacun ayant un répertoire personnel. Cela permet de configurer des comptes de messagerie distincts pour les utilisateurs.
-
-Le fichier de configuration "main.cf" est copié dans le répertoire "/etc/postfix/" de l'image. Ce fichier est essentiel car il contient les paramètres de configuration spécifiques à Postfix, tels que les domaines acceptés et les restrictions de relais.
 #### dovecot.conf
 
 ### Maintenance mail
