@@ -61,11 +61,12 @@ Le service POP-IMAP tournant sous Dovecot, la configuration de ce service fera v
 
 ### Dockerfile
 
-![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/34d0b94d-1254-49c2-99a4-11e56cf1ee27)
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/c1f83fe5-ddd6-4d29-8008-c671bd1f0f44)
+
 
 Explication
 
-Ce Dockerfile utilise l'image MySQL 8.0 pour créer un conteneur Docker contenant un serveur de base de données MySQL. Voici un paragraphe explicatif que vous pouvez présenter à votre professeur :
+Ce Dockerfile utilise l'image MySQL pour créer un conteneur Docker contenant un serveur de base de données MySQL. Voici un paragraphe explicatif que vous pouvez présenter à votre professeur :
 
 Ce Dockerfile est utilisé pour créer une image Docker contenant un serveur de base de données MySQL 8.0. L'image de base "mysql" est utilisée, ce qui garantit que nous utilisons une version stable et prête à l'emploi du serveur MySQL.
 
