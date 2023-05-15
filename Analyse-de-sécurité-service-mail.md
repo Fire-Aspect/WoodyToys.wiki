@@ -30,11 +30,11 @@ Phishing | Moyen | Fort | Elevé | Les mécanismes SPF, DKIM et DMARC.
 Spam | Faible | Moyen | Moyen | l'utilisation d'un filtre anti-spam.
 Malware | Moyen | Fort |  Elevé | l'utilisation d'un logiciel anti-virus. 
 Man-in-the-middle | Moyen | Fort | Elevé |   Le chiffrement des communications protocolaires via TLS.
-Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurité et l'utilisation de listes blanches.
+Déni de service | Moyen | Fort | Elevé | un pare-feu.
 
 ## Identification des contre-mesures
 
-- Phishing :   Le chiffrement des communications protocolaires
+- Phishing : La mise en place de SPF, DKIM et DMARC peut aider à protéger contre les attaques de phishing en renforçant l'authentification des e-mails provenant de votre domaine. Voici comment ces protocoles peuvent être utilisés ensemble pour une meilleure protection 
 
 - Spam : Pour éviter le spam, il faut utiliser un filtre anti-spam pour trier et supprimer automatiquement les messages indésirables. il faut être  prudent lorsque vous donnez votre adresse électronique en ligne, et évitez de cliquer sur des liens ou de télécharger des pièces jointes provenant de sources inconnues.
 
@@ -45,6 +45,12 @@ Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurit
 il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courriels signés par un certificat numérique ou utilisant un cryptage de bout en bout.
 
 - Déni de service (DoS) : 
+Pour prévenir les attaques par déni de service, il faut devoir :
+
+effectuer régulièrement les mises à jour de sécurité de vos logiciels,
+paramétrer correctement votre pare-feu,
+vérifier la complexité de vos mots de passe et les changer régulièrement
+et vérifier que votre hébergeur est préparé pour faire face à ce type d’attaque.
 
 ## La mise en place des contre-mesures
 
