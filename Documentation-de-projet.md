@@ -25,6 +25,20 @@ Le fichier de configuration "main.cf" est copié dans le répertoire "/etc/postf
 
 Explication 
 
+Le fichier de configuration contient les paramètres nécessaires pour configurer le serveur de messagerie Postfix. Tout d'abord, nous définissons l'identité du serveur en spécifiant le nom d'hôte "mail.woodytoys.lan" et le domaine "woodytoys.lan". Cela permet au serveur de se présenter correctement lors des échanges de courrier électronique.
+
+Ensuite, nous définissons "myorigin" comme le domaine d'origine pour les e-mails sortants, qui est défini sur la valeur de "mydomain". Cela garantit que les e-mails sortants auront une adresse source appropriée.
+
+Nous spécifions également les destinations pour lesquelles le serveur acceptera les livraisons de courrier local. Cela inclut le nom d'hôte du serveur lui-même, les noms d'hôte localhost et le domaine "woodytoys.lan". Les e-mails destinés à ces destinations seront acceptés et traités localement.
+
+Le paramètre "smtpd_banner" définit la bannière SMTP affichée lors de la connexion au serveur. Elle est configurée pour afficher le nom d'hôte du serveur, suivi de "ESMTP" et du nom du logiciel de messagerie.
+
+Nous spécifions également les réseaux autorisés à se connecter au serveur SMTP à travers le paramètre "mynetworks". Dans notre configuration, les adresses IP de la plage 192.168.3.0/24, la boucle locale 127.0.0.0/8 et l'adresse IPv6 "::1" sont autorisées à se connecter.
+
+Le paramètre "smtpd_relay_restrictions" indique les restrictions de relais pour les connexions SMTP entrantes. Dans notre cas, nous autorisons les connexions en provenance des réseaux spécifiés dans "mynetworks", et nous rejetons toutes les autres connexions.
+
+Enfin, nous configurons le fichier de journalisation pour enregistrer les activités du serveur de messagerie dans "/var/log/postfix.log". Les deux lignes en commentaire sont des exemples de configuration pour le débogage avancé et peuvent être utilisées si nécessaire.
+
 
 #### dovecot.conf
 
