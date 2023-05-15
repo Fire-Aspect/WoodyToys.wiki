@@ -6,13 +6,20 @@
 
 ### Dockerfile
 
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/d1847505-95b2-474c-a48f-f2613fc68328)
+
+
 Explication 
 
 ### Organisation des fichiers 
 
-- main.cf
+#### main.cf
 
-- dovecot.conf
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/58270a9c-fb6f-471b-a014-f71b365acee5)
+
+Explication 
+
+#### dovecot.conf
 
 ### Maintenance mail
 
