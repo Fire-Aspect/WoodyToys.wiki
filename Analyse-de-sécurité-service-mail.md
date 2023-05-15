@@ -29,12 +29,12 @@ Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 Phishing | Moyen | Fort | Elevé | Les mécanismes SPF, DKIM et DMARC.
 Spam | Faible | Moyen | Moyen | l'utilisation d'un filtre anti-spam.
 Malware | Moyen | Fort |  Elevé | l'utilisation d'un logiciel anti-virus. 
-Man-in-the-middle | Moyen | Fort | Elevé | Un cryptage de bout en bout.
+Man-in-the-middle | Moyen | Fort | Elevé |   Le chiffrement des communications protocolaires via TLS.
 Déni de service | Moyen | Fort | Elevé | Configuration des filtres de sécurité et l'utilisation de listes blanches.
 
 ## Identification des contre-mesures
 
-- Phishing :
+- Phishing :   Le chiffrement des communications protocolaires
 
 - Spam : Pour éviter le spam, il faut utiliser un filtre anti-spam pour trier et supprimer automatiquement les messages indésirables. il faut être  prudent lorsque vous donnez votre adresse électronique en ligne, et évitez de cliquer sur des liens ou de télécharger des pièces jointes provenant de sources inconnues.
 
@@ -49,8 +49,41 @@ il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courri
 ## La mise en place des contre-mesures
 
 ### DMARCSPF et DKIM
-### chiffrement de bout en bout
-### Sender Policy Framework
+
+### Le chiffrement TLs et le chiffrement de bout en bout 
+
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/749257a6-8ba1-44d6-a714-4bac89ff7235)
+
+- Chiffrement TLS: 
+
+Pour le chiffrement entre serveurs, TLS est utilisé entre la couche transport et la couche applicative, et permet donc de chiffrer aussi bien le SMTP que le POP ou l'IMAP.  Comme la cryptographie asymétrique est utilisée, il faut garantir l'authenticité des clés publiques utilisées dans ces transferts.  Des certificats TLS seront donc nécessaires pour chaque serveur.  Ces derniers peuvent être obtenus auprès d'une autorité de certification, comme dans le cas du Web.  
+Lors de l'utilisation de TLS, les services utilisent des ports TCP différents des ports non sécurisés, comme mentionné dans le tableau ci-dessous :
+<html>
+<body>
+<!--StartFragment-->
+
+Service | Port TCP par défaut | Port sécurisé
+-- | -- | --
+SMTP | 25 | 587 (= port utilisé pour la soumission des emails au MSA)
+IMAP | 143 | 993
+POP3 | 110 | 995
+
+<!--EndFragment-->
+</body>
+</html>
+
+- chiffrement de bout en bout :
+ La contre-mesure adéquate contre les menaces pesant sur la confidentialité est le chiffrement des communications et/ou des emails.   Le chiffrement des communications protocolaires (SMTP, IMAP, POP), via TLS, permet de s'assurer qu'un message ne sera pas lu lors du transfert entre deux agents.  Par contre, les communications étant déchiffrées à chaque étape de la transmission, ce chiffrement ne garantit pas la confidentialité du message au niveau du serveur.  
+Pour garantir cela, une seconde couche de chiffrement peut être utilisée, au niveau des postes clients.  Il s'agit cette fois d'un chiffrement de bout en bout : l'émetteur chiffre le contenu de l'email, qui est donc indéchiffrable lors du transfert d'agent en agent.  Le destinataire effectue alors le déchiffrement et peut prendre connaissance du message.  Les mécanismes S-MIME et PGP sont deux solutions permettant de réaliser ce chiffrement de bout en bout.  
+
+### DMARC, SPF et DKIM
+
+SPF est l’abréviation de « Sender Policy Framework ». Cette méthode permet aux serveurs de messagerie de vérifier si un Email reçu provient réellement du serveur hôte déclaré. Cette vérification SPF est effectuée automatiquement en arrière-plan ; en tant qu’utilisateur final, vous ne remarquez rien.
+
+Le SPF détermine de manière simplifiée les serveurs de messagerie autorisés à envoyer des mails pour le domaine. Les serveurs de messagerie sont alors identifiés par leur nom ou leur adresse IP.
+
+Exemple : un Email expédié par marie.exemple@gmx.com ne peut être envoyé que par l’intermédiaire de l’une des adresses IP suivantes : 213.165.64.0, 74.208.5.64, 74.208.122.0, 212.227.126.128, 212.227.15.0, 212.227.17.0, 74.208.4.192, 82.165.159.0, 217.72.207.0. Ces adresses IP sont donc répertoriées dans le SPF record du domaine gmx.com. Le serveur de messagerie du destinataire peut maintenant vérifier si l’adresse IP qu’il lit dans l’en-tête de l’Email figure ou non sur cette liste.
+
 
 ## Documentation des risques résiduels
 
@@ -61,6 +94,5 @@ il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courri
 - Vulnérabilités de la plateforme : les plates-formes de messagerie électronique peuvent être sujettes à des vulnérabilités, telles que des failles de sécurité, des erreurs de configuration et des bugs. Ces vulnérabilités peuvent être exploitées pour compromettre la sécurité du système et accéder à des informations sensibles.
 
 ## Maintenance
-![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/9a3cda44-2a9a-4a26-b5a7-e29919b7525e)
 
 ## Bibliographie
