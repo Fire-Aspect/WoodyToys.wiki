@@ -37,8 +37,7 @@ Nous spécifions également les réseaux autorisés à se connecter au serveur S
 
 Le paramètre "smtpd_relay_restrictions" indique les restrictions de relais pour les connexions SMTP entrantes. Dans notre cas, nous autorisons les connexions en provenance des réseaux spécifiés dans "mynetworks", et nous rejetons toutes les autres connexions.
 
-Enfin, nous configurons le fichier de journalisation pour enregistrer les activités du serveur de messagerie dans "/var/log/postfix.log". Les deux lignes en commentaire sont des exemples de configuration pour le débogage avancé et peuvent être utilisées si nécessaire.
-
+Enfin, nous configurons le fichier de journalisation pour enregistrer les activités du serveur de messagerie dans "/var/log/postfix.log". 
 
 #### dovecot.conf
 
