@@ -149,3 +149,7 @@ Réviser régulièrement les autorisations accordées et révoquer les accès no
 - L'évolution des technologies et des normes dans le domaine du DNS peut introduire de nouveaux défis et risques de sécurité qui n'ont pas été envisagés lors de l'analyse initiale.
 ##### Impact: 
 - Les changements technologiques et les nouveaux standards pourraient exposer l'enregistrement SOA à de nouvelles vulnérabilités ou à des incompatibilités potentielles.
+
+## Maintenance
+
+## Bibliographie
