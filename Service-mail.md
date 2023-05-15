@@ -17,6 +17,14 @@ Explication:
 
 ### dovecote.conf
 
+## Ajouter un nouveau compte mail:
+
+## La mise à jour
+
+## Troubleshooting
+
+## Les erreurs fréquantes et solutions
+
 
 ## Maintenance Mail
 
