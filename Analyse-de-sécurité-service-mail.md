@@ -101,5 +101,10 @@ Exemple : un Email expédié par marie.exemple@gmx.com ne peut être envoyé que
 - Vulnérabilités de la plateforme : les plates-formes de messagerie électronique peuvent être sujettes à des vulnérabilités, telles que des failles de sécurité, des erreurs de configuration et des bugs. Ces vulnérabilités peuvent être exploitées pour compromettre la sécurité du système et accéder à des informations sensibles.
 
 ## Maintenance
+- Mises à jour régulières : il faut assurer de maintenir à jour tous les composants du serveur de messagerie, y compris le système d'exploitation, le logiciel de messagerie lui-même et les applications tierces utilisées.
+
+- Surveillance continue : il faut Utilise des outils de surveillance pour suivre les performances du serveur de messagerie, la disponibilité du service, la consommation des ressources, les files d'attente, etc. Cela permet de détecter rapidement les problèmes potentiels et de les résoudre avant qu'ils n'affectent les utilisateurs.
+
+- Sécurité renforcée : il faut  Mettre en œuvre des mesures de sécurité robustes pour protéger le service de messagerie contre les menaces. Cela peut inclure l'utilisation de certificats SSL/TLS pour le cryptage des communications, la configuration de politiques de sécurité strictes, la mise en place de filtres anti-spam et anti-malware, et la sensibilisation des utilisateurs aux meilleures pratiques de sécurité.
 
 ## Bibliographie
