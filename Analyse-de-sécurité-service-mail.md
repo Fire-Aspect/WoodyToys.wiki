@@ -48,8 +48,6 @@ il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courri
 
 ## La mise en place des contre-mesures
 
-### DMARCSPF et DKIM
-
 ### Le chiffrement TLs et le chiffrement de bout en bout 
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/749257a6-8ba1-44d6-a714-4bac89ff7235)
@@ -82,6 +80,8 @@ Pour garantir cela, une seconde couche de chiffrement peut être utilisée, au n
 Exemple : un Email expédié par marie.exemple@gmx.com ne peut être envoyé que par l’intermédiaire de l’une des adresses IP suivantes : 213.165.64.0, 74.208.5.64, 74.208.122.0, 212.227.126.128, 212.227.15.0, 212.227.17.0, 74.208.4.192, 82.165.159.0, 217.72.207.0. Ces adresses IP sont donc répertoriées dans le SPF record du domaine gmx.com. Le serveur de messagerie du destinataire peut maintenant vérifier si l’adresse IP qu’il lit dans l’en-tête de l’Email figure ou non sur cette liste.
 
 - DomainKeys Identified Mail (DKIM) permet au propriétaire d'un domaine de signer les e-mails sortants avec une clé privée, et les serveurs de messagerie peuvent vérifier cette signature en utilisant la clé publique correspondante. Cela confirme l'authenticité de l'e-mail et permet de détecter toute altération ou falsification.
+
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/934c6e73-c3b5-4310-aa7d-2de8ba359e41)
 
 - Le système DMARC (Domain-based Message Authentication Reporting and Conformance) complète SPF et DKIM en fournissant des instructions aux serveurs de messagerie récepteurs sur la manière de traiter les e-mails qui ne répondent pas aux critères SPF ou DKIM. Il permet également de recevoir des rapports sur les e-mails qui passent ou échouent à ces contrôles.
 
