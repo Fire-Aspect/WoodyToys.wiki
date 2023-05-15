@@ -65,4 +65,16 @@ Le service POP-IMAP tournant sous Dovecot, la configuration de ce service fera v
 
 Explication
 
+Ce Dockerfile utilise l'image MySQL 8.0 pour créer un conteneur Docker contenant un serveur de base de données MySQL. Voici un paragraphe explicatif que vous pouvez présenter à votre professeur :
+
+Ce Dockerfile est utilisé pour créer une image Docker contenant un serveur de base de données MySQL 8.0. L'image de base "mysql" est utilisée, ce qui garantit que nous utilisons une version stable et prête à l'emploi du serveur MySQL.
+
+Nous définissons ensuite plusieurs variables d'environnement pour configurer l'instance MySQL dans le conteneur. La variable "MYSQL_USER" définit le nom d'utilisateur pour l'accès à la base de données, tandis que "MYSQL_PASSWORD" définit le mot de passe correspondant.
+
+La variable "MYSQL_ROOT_PASSWORD" est utilisée pour définir le mot de passe de l'utilisateur root, qui dispose de tous les privilèges sur le serveur MySQL.
+
+De plus, nous définissons la variable "MYSQL_DATABASE" pour créer une nouvelle base de données avec le nom spécifié.
+
+Enfin, nous exposons le port 1527, en utilisant la commande "EXPOSE". Cela permet aux autres conteneurs ou applications d'accéder au serveur MySQL.
+
 ## Cloud
