@@ -78,11 +78,12 @@ Pour garantir cela, une seconde couche de chiffrement peut être utilisée, au n
 
 ### DMARC, SPF et DKIM
 
-SPF est l’abréviation de « Sender Policy Framework ». Cette méthode permet aux serveurs de messagerie de vérifier si un Email reçu provient réellement du serveur hôte déclaré. Cette vérification SPF est effectuée automatiquement en arrière-plan ; en tant qu’utilisateur final, vous ne remarquez rien.
-
-Le SPF détermine de manière simplifiée les serveurs de messagerie autorisés à envoyer des mails pour le domaine. Les serveurs de messagerie sont alors identifiés par leur nom ou leur adresse IP.
-
+- Le cadre Sender Policy Framework (SPF) permet à un domaine de spécifier les serveurs autorisés à envoyer des e-mails en répertoriant leurs adresses IP. Cela aide les serveurs de messagerie à vérifier si un e-mail provient réellement du domaine d'expédition.
 Exemple : un Email expédié par marie.exemple@gmx.com ne peut être envoyé que par l’intermédiaire de l’une des adresses IP suivantes : 213.165.64.0, 74.208.5.64, 74.208.122.0, 212.227.126.128, 212.227.15.0, 212.227.17.0, 74.208.4.192, 82.165.159.0, 217.72.207.0. Ces adresses IP sont donc répertoriées dans le SPF record du domaine gmx.com. Le serveur de messagerie du destinataire peut maintenant vérifier si l’adresse IP qu’il lit dans l’en-tête de l’Email figure ou non sur cette liste.
+
+- DomainKeys Identified Mail (DKIM) permet au propriétaire d'un domaine de signer les e-mails sortants avec une clé privée, et les serveurs de messagerie peuvent vérifier cette signature en utilisant la clé publique correspondante. Cela confirme l'authenticité de l'e-mail et permet de détecter toute altération ou falsification.
+
+- Le système DMARC (Domain-based Message Authentication Reporting and Conformance) complète SPF et DKIM en fournissant des instructions aux serveurs de messagerie récepteurs sur la manière de traiter les e-mails qui ne répondent pas aux critères SPF ou DKIM. Il permet également de recevoir des rapports sur les e-mails qui passent ou échouent à ces contrôles.
 
 
 ## Documentation des risques résiduels
