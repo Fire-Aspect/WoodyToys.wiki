@@ -40,9 +40,7 @@ Déni de service | Moyen | Fort | Elevé | un pare-feu.
 
 - Logiciel Malveillant : Pour éviter les logiciels malveillants, il ni télécharger ni ouvrir des pièces jointes provenant de sources inconnues. il faut Utiliser toujours un logiciel anti-virus .
 
-- Attaques de type "Man-in-the-Middle" : Pour éviter les attaques de type man-in-the-middle
-
-il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courriels signés par un certificat numérique ou utilisant un cryptage de bout en bout.
+- Attaques de type "Man-in-the-Middle" : Pour éviter les attaques de type man-in-the-middle, il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courriels signés par un certificat numérique ou utilisant un cryptage de bout en bout.
 
 - Déni de service (DoS) : 
 Pour prévenir les attaques par déni de service, il faut devoir :
