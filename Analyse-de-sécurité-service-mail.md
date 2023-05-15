@@ -106,8 +106,13 @@ Exemple : un Email expédié par marie.exemple@gmx.com ne peut être envoyé que
 - Sécurité renforcée : il faut  Mettre en œuvre des mesures de sécurité robustes pour protéger le service de messagerie contre les menaces. Cela peut inclure l'utilisation de certificats SSL/TLS pour le cryptage des communications, la configuration de politiques de sécurité strictes, la mise en place de filtres anti-spam et anti-malware, et la sensibilisation des utilisateurs aux meilleures pratiques de sécurité.
 
 ## Bibliographie
-- Comprendre les différents types de menaces pour la sécurité du courrier électronique et comment les éviter: https://powerdmarc.com/fr/different-types-of-email-security-threats/amp/ 
+- Comprendre les différents types de menaces pour la sécurité du courrier électronique et comment les éviter : https://powerdmarc.com/fr/different-types-of-email-security-threats/amp/ 
 
-- V.VAN DEN SCHRIECK Synthése et références pour la théorie '6. Mail : Déploiement et sécurisation': https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77114
+- V.VAN DEN SCHRIECK Synthèse et références pour la théorie '6. Mail : Déploiement et sécurisation' : https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77114
 
-- 
+- déni de service (DDoS) : https://www.economie.gouv.fr/entreprises/attaque-par-deni-service-ddos
+
+- Comprendre et utiliser un SPF record : https://www.ionos.fr/digitalguide/email/securite-email/quest-ce-quun-spf-record/
+
+- Que sont DMARC, DKIM et SPF ? : https://www.cloudflare.com/fr-fr/learning/email-security/dmarc-dkim-spf/
+
