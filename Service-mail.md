@@ -4,8 +4,20 @@
 
 Explication: 
 
-## main.cf 
+## organisation de fichier: 
+
+
+### main.cf 
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/59b536fe-2980-44a0-96ca-cb3c202d573d)
+
+
+Explication:
+
+
+### dovecote.conf
+
+
+## Maintenance Mail
 
 
