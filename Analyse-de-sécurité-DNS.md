@@ -74,7 +74,8 @@ Une requête DNS est alors envoyée à un serveur DNS, déclaré au niveau de A,
 Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
 Limiter le cache et vérifier qu'il ne garde pas les enregistrements additionnels.
 Ne pas baser de systèmes d'authentifications par le nom de domaine : Cela n'est pas fiable du tout.
-- Il faut aussi mettre en place le système d'authentification DNSSEC.
+- Il faut aussi mettre en place le système d'authentification DNSSEC pour permettre l'utilisation de la cryptographie asymétrique et permettre l'authenticité et l'intégriter des échanges.
+- Implémenter TLS permet de donner de la confidentialité en chiffrant les échanges.
 
 ### Tunneling DNS : 
 - Il existe deux méthodes générales pour détecter une mauvaise utilisation du DNS : l’analyse de la charge utile et l’analyse du trafic.
@@ -90,9 +91,13 @@ On peut alors utiliser des outils de surveillance du DNS comme dnsHunter ou reas
 
 
 ## La mise en place des contre-mesures
+***
+
+### Implémenter le DNSSEC au résolveur en effectuant la validation des records qu'ils reçoivent, et refuser ceux dont la validation n'aboutit pas grace à un système s'access list.
 
 ## Documentation des risques résiduels
+***
 
-## Maintenance
+- Pour la menace de DOS, nous ne pouvons pas faire grand chose à l'echelle de l'entreprise. Nous nous reposons sur la sécurité fournie par notre hébergeur pour ce qui est de la détection et protection contre des DOS.
 
-## Bibliographie
+- Nous n'avons pas l'intention de mettre de mettre en place le TLS car ce n'est pas encore très bien supporté sur les serveurs DNS donc les échanges ne seront pas chiffré.
