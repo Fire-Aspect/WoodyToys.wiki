@@ -61,5 +61,6 @@ il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courri
 - Vulnérabilités de la plateforme : les plates-formes de messagerie électronique peuvent être sujettes à des vulnérabilités, telles que des failles de sécurité, des erreurs de configuration et des bugs. Ces vulnérabilités peuvent être exploitées pour compromettre la sécurité du système et accéder à des informations sensibles.
 
 ## Maintenance
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/9a3cda44-2a9a-4a26-b5a7-e29919b7525e)
 
 ## Bibliographie
