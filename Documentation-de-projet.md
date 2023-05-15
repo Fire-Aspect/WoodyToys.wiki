@@ -47,11 +47,21 @@ Le service POP-IMAP tournant sous Dovecot, la configuration de ce service fera v
 
 #### L'ajout d'un nouveau compte
 
+Dans le container user il faut taper : adduder "nom" et définir un mot de passe et fournir d'autres informations requises pour le nouvel utilisateur.
+
 #### La mise à jour
+
+- Il faut effectuer une sauvegarde du fichier de configuration principal de Postfix, "main.cf", situé dans le répertoire "/etc/postfix". Il est également recommandé de sauvegarder tout le répertoire de configuration de Postfix pour une plus grande sécurité et apres il faut désinstaller et installer postfix.
 
 #### TroubleShooting
 
+ il faut accéder aux logs de conteneur et  consulter les logs et identifier d'éventuelles erreurs ou problèmes .
+
+
 #### Les erreurs fréquentes
+- les conflits liés à l'utilisation des mêmes noms d'utilisateur et mots de passe .
+
+Solution : mettre des noms d'utilisateur et des mots de passe différents , en veillant à ce qu'ils respectent les exigences de sécurité.
 
 
 
