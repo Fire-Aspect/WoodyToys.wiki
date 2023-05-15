@@ -41,6 +41,8 @@ Enfin, nous configurons le fichier de journalisation pour enregistrer les activi
 
 #### dovecot.conf
 
+Le service POP-IMAP tournant sous Dovecot, la configuration de ce service fera via le fichier dovecot.conf et se trouvant dans le répertoire /etc/dovecot.
+
 ### Maintenance mail
 
 #### L'ajout d'un nouveau compte
