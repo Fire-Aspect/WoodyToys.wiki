@@ -74,6 +74,7 @@ Une requête DNS est alors envoyée à un serveur DNS, déclaré au niveau de A,
 Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
 Limiter le cache et vérifier qu'il ne garde pas les enregistrements additionnels.
 Ne pas baser de systèmes d'authentifications par le nom de domaine : Cela n'est pas fiable du tout.
+- Il faut aussi mettre en place le système d'authentification DNSSEC.
 
 ### Tunneling DNS : 
 - Il existe deux méthodes générales pour détecter une mauvaise utilisation du DNS : l’analyse de la charge utile et l’analyse du trafic.
