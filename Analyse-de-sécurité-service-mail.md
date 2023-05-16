@@ -43,7 +43,7 @@ Déni de service | Moyen | Fort | Elevé | un pare-feu.
 
 - Spam : Pour éviter le spam, il faut utiliser un filtre anti-spam pour trier et supprimer automatiquement les messages indésirables. il faut être  prudent lorsque vous donnez votre adresse électronique en ligne, et évitez de cliquer sur des liens ou de télécharger des pièces jointes provenant de sources inconnues.
 
-- Logiciel Malveillant : Pour éviter les logiciels malveillants, il ni télécharger ni ouvrir des pièces jointes provenant de sources inconnues. il faut Utiliser toujours un logiciel anti-virus .
+- Logiciel Malveillant : Pour éviter les logiciels malveillants, il faut ni télécharger ni ouvrir des pièces jointes provenant de sources inconnues. il faut Utiliser toujours un logiciel anti-virus .
 
 - Attaques de type "Man-in-the-Middle" : Pour éviter les attaques de type man-in-the-middle, il faut Utiliser le cryptage pour protéger vos e-mails et Rechercher les courriels signés par un certificat numérique ou utilisant un cryptage de bout en bout.
 
