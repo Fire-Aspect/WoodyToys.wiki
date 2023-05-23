@@ -47,7 +47,7 @@ Le service POP-IMAP tournant sous Dovecot, la configuration de ce service fera v
 
 #### L'ajout d'un nouveau compte
 
-Dans le container user il faut taper : adduder "nom" et définir un mot de passe et fournir d'autres informations requises pour le nouvel utilisateur.
+Dans le container user il faut taper : adduser "nom" et définir un mot de passe et fournir d'autres informations requises pour le nouvel utilisateur.
 
 #### La mise à jour
 
