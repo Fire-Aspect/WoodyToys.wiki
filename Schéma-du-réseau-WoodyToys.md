@@ -8,3 +8,8 @@ _Groupe_   | _Auteurs_
 
 ## Description et motivation
 
+Deux sous réseaux : - un interne
+                    - un publique
+
+Les requêtes externes passent d'abord par le par feu qu'utilise notre hébergeur avant d'arriver dans notre réseau. Après cela elle seront rédiger vers les services publiques demandés, elle ne peuvent pas acceder au réseau interne.
+Les requêtes des utilisateurs internes qui veulent acceder à internet passe par le résolveur interne qui va envoyé la requête vers internet.
