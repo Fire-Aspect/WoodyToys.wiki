@@ -4,6 +4,7 @@ _Groupe_   | _Auteurs_
 
 ## Schéma
 
-![Woodytoys](https://user-images.githubusercontent.com/16897042/225465858-b3804a08-c9d8-4d62-8781-8b38c758350e.png)
+![Woodytoys](https://github.com/Fire-Aspect/WoodyToys/assets/93075494/f0f3d5a3-e9f7-4292-9800-cbba692b092f)
 
 ## Description et motivation
+
