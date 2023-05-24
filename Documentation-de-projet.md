@@ -1,5 +1,18 @@
 ## DNS
 
+### Ajout d'une zone dans le fichier de configuration :
+
+IL faut accéder au fichier de configuration du résolveur et ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lab"), le type de requête (par exemple, "type forward") et les serveurs forwarders qui seront utilisés pour résoudre les requêtes DNS pour cette zone.
+
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/8ad8fd11-7ec8-412b-82ee-ae56500b8c15)
+
+Explication
+
+"woodytoys.lab" est le nom de la zone, "type forward" indique que les requêtes DNS pour cette zone seront acheminées vers d'autres serveurs, et "forwarders { 192.168.3.5; }" spécifie l'adresse IP du serveur forwarder à utiliser. La directive "forward only" indique que le résolveur DNS doit uniquement effectuer des requêtes de résolution DNS et ne pas agir en tant que serveur d'autorité pour cette zone.
+
+
+### Ajout d'une zone dans le fichier de configuration :
+
 ## SOA
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/98fb9cf0-1c84-4077-a86f-a4768417e3ce) 
@@ -10,7 +23,7 @@ ce Dockerfile crée une image personnalisée contenant les fichiers de configura
 
 ### Ajout d'une zone dans le fichier de configuration :
 
-1. Pour ajouter une zone dans le fichier de configuration du résolveur il faut ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lan"), suivie du type "master" pour indiquer que ce serveur DNS est l'autorité principale pour cette zone. Par exemple :
+1. Pour ajouter une zone dans le fichier de configuration du SOA il faut ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lan"), suivie du type "master" pour indiquer que ce serveur DNS est l'autorité principale pour cette zone. Par exemple :
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/b6694349-fed4-40db-bbf9-3bd1f96bd398)
 
