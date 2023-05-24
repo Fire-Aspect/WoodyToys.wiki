@@ -2,7 +2,7 @@
 
 ### Ajout d'une zone dans le fichier de configuration :
 
-IL faut accéder au fichier de configuration du résolveur et ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lab"), le type de requête (par exemple, "type forward") et les serveurs forwarders qui seront utilisés pour résoudre les requêtes DNS pour cette zone.
+IL faut accéder au fichier de configuration du résolveur et ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lan"), le type de requête (par exemple, "type forward") et les serveurs forwarders qui seront utilisés pour résoudre les requêtes DNS pour cette zone.
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/8ad8fd11-7ec8-412b-82ee-ae56500b8c15)
 
