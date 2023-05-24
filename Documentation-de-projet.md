@@ -2,6 +2,17 @@
 
 ## SOA
 
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/98fb9cf0-1c84-4077-a86f-a4768417e3ce) 
+
+Explication: 
+
+ce Dockerfile crée une image personnalisée contenant les fichiers de configuration spécifiés et lance un conteneur Bind9 avec ces configurations préchargées. Cela facilite la mise en place d'un serveur DNS Bind9 dans un environnement Docker.
+
+### Ajout d'une zone dans le fichier de configuration :
+
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/b6694349-fed4-40db-bbf9-3bd1f96bd398)
+
+Explication 
 
 ## Service Mail
 
