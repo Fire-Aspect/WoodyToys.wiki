@@ -10,11 +10,15 @@ ce Dockerfile crée une image personnalisée contenant les fichiers de configura
 
 ### Ajout d'une zone dans le fichier de configuration :
 
-Pour ajouter une zone dans le fichier de configuration du résolveur il faut ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lan"), suivie du type "master" pour indiquer que ce serveur DNS est l'autorité principale pour cette zone. Par exemple :
+1. Pour ajouter une zone dans le fichier de configuration du résolveur il faut ajouter la directive "zone" pour définir la zone. Cette directive doit spécifier le nom de la zone ("woodytoys.lan"), suivie du type "master" pour indiquer que ce serveur DNS est l'autorité principale pour cette zone. Par exemple :
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/b6694349-fed4-40db-bbf9-3bd1f96bd398)
 
 Dans cet exemple, "woodytoys.lan" est le nom de la zone qu'on souhaite ajouter, et "type master" indique que ce serveur est l'autorité principale pour la zone. La directive "file" spécifie le chemin du fichier de zone qui contiendra les enregistrements spécifiques à cette zone.
+
+2. Et apres on crée un fichier de zone pour "woodytoys.lan"
+
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/7c4870dc-29ab-4238-8517-c074759d27bd)
 
 
 ## Service Mail
