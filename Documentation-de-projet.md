@@ -1,6 +1,7 @@
 ## DNS
 
 ## SOA
+
 options {
     directory "/var/cache/bind";
 	
@@ -47,6 +48,7 @@ zone "3.168.192.in-addr.arpa" IN {
 	allow-update { none; };
 	notify no;
 };
+
 ## Service Mail
 
 ### Dockerfile
