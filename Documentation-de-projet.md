@@ -11,8 +11,6 @@ Explication
 "woodytoys.lab" est le nom de la zone, "type forward" indique que les requêtes DNS pour cette zone seront acheminées vers d'autres serveurs, et "forwarders { 192.168.3.5; }" spécifie l'adresse IP du serveur forwarder à utiliser. La directive "forward only" indique que le résolveur DNS doit uniquement effectuer des requêtes de résolution DNS et ne pas agir en tant que serveur d'autorité pour cette zone.
 
 
-### Ajout d'une zone dans le fichier de configuration :
-
 ## SOA
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/95857346/98fb9cf0-1c84-4077-a86f-a4768417e3ce) 
