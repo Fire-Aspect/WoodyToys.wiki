@@ -175,13 +175,10 @@ Avec la nouvelle clé créée on peut revenir sur l'instance EC2, cliquer encore
 Amazon nous donne directement les étapes à suivre pour se connecter via Linux
 
 Pour une connexion via Windows quand on télécharge la clé, on ouvre PowerShell dans l'emplacement où on a téléchargé la clé. Il faut modifier les permissions du fichier avec les commandes suivantes :
-`
-icacls.exe Woodytoys.pem /reset
 
-icacls.exe Woodytoys.pem /grant:r "$($env:username):(r)" 
-
-icacls.exe Woodytoys.pem /inheritance:r
-`
+`icacls.exe Woodytoys.pem /reset`
+`icacls.exe Woodytoys.pem /grant:r "$($env:username):(r)"`
+`icacls.exe Woodytoys.pem /inheritance:r`
 
 
 Finalement on utilise la même commande qu'Amazon nous a donné pour se connecter : 
