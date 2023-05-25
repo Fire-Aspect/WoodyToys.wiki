@@ -2,7 +2,8 @@
 ***
 
 #### Enregistrements SOA :
-- Les enregistrements SOA eux-mêmes sont un bien précieux. Ils contiennent des informations essentielles pour le fonctionnement de la zone DNS, comme le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. Si ces enregistrements sont modifiés de manière non autorisée, cela pourrait causer des problèmes de fonctionnement du DNS.
+- Les enregistrements SOA eux-mêmes sont un bien précieux. Ils contiennent des informations essentielles pour le fonctionnement de la zone DNS, comme le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. 
+Si ces enregistrements sont modifiés de manière non autorisée, cela pourrait causer des problèmes de fonctionnement du DNS.
 
 #### Données de trafic : 
 - Les données qui transitent par le système DNS sont également un bien à protéger. Cela peut inclure des informations sensibles qui pourraient être interceptées ou modifiées.
@@ -17,7 +18,10 @@
 ## Identification des menaces
 
 #### Accès non autorisé ou modification de l'enregistrement SOA :
-L'accès non autorisé à l'enregistrement SOA peut entraîner des modifications indésirables de ses paramètres essentiels tels que le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. Les individus malveillants pourraient altérer ces informations vitales, ce qui perturberait le fonctionnement du DNS et pourrait rediriger le trafic vers des serveurs DNS malveillants. Pour atténuer cette menace, il est essentiel de mettre en place des mesures de sécurité robustes telles que des mots de passe forts, des politiques d'accès strictes et une surveillance régulière des activités liées à l'enregistrement SOA.
+L'accès non autorisé à l'enregistrement SOA peut entraîner des modifications indésirables de ses paramètres essentiels tels que le serveur DNS principal, le contact administratif, et les paramètres de rafraîchissement, de réessai et d'expiration. 
+
+Les individus malveillants pourraient altérer ces informations vitales, ce qui perturberait le fonctionnement du DNS et pourrait rediriger le trafic vers des serveurs DNS malveillants. 
+Pour atténuer cette menace, il est essentiel de mettre en place des mesures de sécurité robustes telles que des mots de passe forts, des politiques d'accès strictes et une surveillance régulière des activités liées à l'enregistrement SOA.
 
 #### Vol ou utilisation abusive des informations d'identification de l'enregistrement SOA :
 Les informations d'identification de l'enregistrement SOA, qui permettent d'accéder et de modifier ses paramètres, peuvent être ciblées par des individus malveillants. Le vol ou l'utilisation abusive de ces informations peut entraîner des accès non autorisés aux paramètres de configuration DNS, des modifications indésirables de la zone DNS et une atteinte à l'intégrité des enregistrements SOA. Pour atténuer cette menace, il est recommandé de mettre en place des politiques de gestion des identités et des accès (IAM) solides, d'utiliser des méthodes d'authentification forte comme l'authentification à deux facteurs, et de réviser régulièrement les autorisations accordées pour éviter les abus.
