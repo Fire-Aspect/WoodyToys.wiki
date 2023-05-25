@@ -111,20 +111,20 @@ Solution : mettre des noms d'utilisateur et des mots de passe différents , en v
 
 - Par après nous allons rajouter notre nouveau site "exemple" dans le fichier httpd.conf avec cette structure : 
 
-<VirtualHost *:80>
-        ServerName exemple.m1-1.iglesias1602.site
-        DocumentRoot "/usr/local/apache2/htdocs/site_exemple"
-        ServerAdmin mail du gestionnaire
-        <Directory /usr/local/apache2/htdocs/site_exemple>
-                Options Indexes FollowSymLinks
-                Order allow,deny
-                Allow from all
-                Require all granted
-        </Directory>
-        <IfModule dir_module>
-                DirectoryIndex index.html
-        </IfModule>
-</VirtualHost>
+`<VirtualHost *:80>`
+        `ServerName exemple.m1-1.iglesias1602.site`
+        `DocumentRoot "/usr/local/apache2/htdocs/site_exemple"`
+        `ServerAdmin mail du gestionnaire`
+        `<Directory /usr/local/apache2/htdocs/site_exemple>`
+                `Options Indexes FollowSymLinks`
+                `Order allow,deny`
+                `Allow from all`
+                `Require all granted`
+        `</Directory>`
+        `<IfModule dir_module>`
+                `DirectoryIndex index.html`
+        `</IfModule>`
+`</VirtualHost>`
 
 - La dernière étape est de renseigner le site dans notre SOA pour le rendre accessible de l'extérieur.
 On doit juste rajouter un record A avec cette structure : 
