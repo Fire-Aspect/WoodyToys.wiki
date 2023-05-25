@@ -153,3 +153,26 @@ Réviser régulièrement les autorisations accordées et révoquer les accès no
 ## Maintenance
 
 ## Bibliographie
+- Domain Name Services (DNS) Risk Assessment | CISA. (2021, April 23). Cybersecurity and Infrastructure Security Agency CISA. https://www.cisa.gov/resources-tools/resources/domain-name-services-dns-risk-assessment
+
+- Liu, D., & Duan, R. (2021, September 16). Dangling Domains: Security Threats, Detection and Prevalence. Unit 42. https://unit42.paloaltonetworks.com/dangling-domains/
+
+- Chen, Z. (2021, August 31). DNS Rebinding Attack: How Malicious Websites Exploit Private Networks. Unit 42. https://unit42.paloaltonetworks.com/dns-rebinding/
+
+- Taylor, R. (2023). Four major DNS attack types and how to mitigate them. BlueCat Networks. https://bluecatnetworks.com/blog/four-major-dns-attack-types-and-how-to-mitigate-them/
+
+- Violino, B. (2022, March 3). The 5 big DNS attacks and how to mitigate them. Network World. https://www.networkworld.com/article/3409719/worst-dns-attacks-and-how-to-mitigate-them.html
+
+- Does the Time-To-Live (TTL) value of DNS records have any security implications? (n.d.). Information Security Stack Exchange. https://security.stackexchange.com/questions/261312/does-the-time-to-live-ttl-value-of-dns-records-have-any-security-implications
+
+- Mohan, R. (2011). Five DNS Threats You Should Protect Against. SecurityWeek. https://www.securityweek.com/five-dns-threats-you-should-protect-against/
+
+- Ali, Z. (2020, March 11). Most Threatening DNS Security Risks And How To Avoid Them. HackRead | Latest Cybersecurity and Hacking News Site. https://www.hackread.com/most-threatening-dns-security-risks-how-to-avoid-them/
+
+- DNSSEC – What Is It and Why Is It Important? - ICANN. (2019, March 5). https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-05-en
+
+- Configuring DNSSEC for a domain - Amazon Route 53. (n.d.). https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-configure-dnssec.html
+
+- DNS Security: A Complete Guide to Managing DNSSEC. (n.d.). Authentic Web. https://authenticweb.com/guides/a-complete-guide-to-managing-dnssec/
+
+- Constantin, L. (2020, July 30). DNSSEC explained: Why you might want to implement it on your domain. CSO Online. https://www.csoonline.com/article/3569277/dnssec-explained-why-you-might-want-to-implement-it-on-your-domain.html
