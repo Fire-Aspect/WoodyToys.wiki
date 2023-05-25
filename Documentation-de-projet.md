@@ -168,7 +168,7 @@ On rempli les informations pour la clé, et on choisi le format .pem (Le format 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/c4aceae5-050b-46a5-9a82-3ef22a5224c0)
 
 
-Avec la nouvelle clé créée on peut revenir sur l'instance EC2, cliquer encore une fois sur 'Connecter' et dans cette page il faut cliquer sur 'SSH Client'.
+Avec la nouvelle clé, on peut revenir sur l'instance EC2, cliquer encore une fois sur 'Connecter' et dans cette page il faut cliquer sur 'SSH Client'.
 
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/286f1a10-696f-41bd-8f05-db69319ed898)
 
