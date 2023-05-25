@@ -19,7 +19,7 @@ Explication
 
 Explication: 
 
-ce Dockerfile crée une image personnalisée contenant les fichiers de configuration spécifiés et lance un conteneur Bind9 avec ces configurations préchargées. Cela facilite la mise en place d'un serveur DNS Bind9 dans un environnement Docker.
+ce Dockerfile crée une image personnalisée contenant les fichiers de configuration spécifiés et lance un conteneur Bind9 avec ces configurations préchargées. 
 
 ### Ajout d'une zone dans le fichier de configuration :
 
