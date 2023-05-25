@@ -169,6 +169,6 @@ En conclusion, Amazon AWS s'avère être un choix judicieux pour les entreprises
 - Cohen, I. (2021, October 27). Digital Ocean vs Microsoft Azure 2023 - There’s a clear winner. HostAdvice. https://hostadvice.com/tools/web-hosting-comparison/digital-ocean-vs-microsoft-azure/
 - Varia, J., & Mathew, S. (2014). Overview of amazon web services. Amazon Web Services, 105.
 - Gupta, B., Mittal, P., & Mufti, T. (2021, March). A review on Amazon web service (AWS), Microsoft azure & Google cloud platform (GCP) services. In Proceedings of the 2nd International Conference on ICT for Digital, Smart, and Sustainable Development, ICIDSSD 2020, 27-28 February 2020, Jamia Hamdard, New Delhi, India.
-- Azure, M. (2016). Microsoft azure. línea]. Available: https://docs. microsoft. com/es-es/azure/virtual-machines/linux/quick-createportal.[Último acceso: 10 Diciembre 2017].
+- Azure, M. (2016). Microsoft azure. línea]. Available: https://docs.microsoft.com/es-es/azure/virtual-machines/linux/quick-createportal.[Último acceso: 10 Diciembre 2017].
 - Gandhi, V. A., & Kumbharana, C. K. (2014). Comparative study of Amazon EC2 and Microsoft Azure cloud architecture. International Journal of Advanced Networking & Applications, 117-123.
 - Taylor, D. (2023, February 25). Heroku vs AWS: What is the Difference? Guru99. https://www.guru99.com/heroku-vs-aws.html
