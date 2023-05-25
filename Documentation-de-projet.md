@@ -115,7 +115,6 @@ Solution : mettre des noms d'utilisateur et des mots de passe différents , en v
         ServerName exemple.m1-1.iglesias1602.site
         DocumentRoot "/usr/local/apache2/htdocs/site_exemple"
         ServerAdmin mail du gestionnaire
-
         <Directory /usr/local/apache2/htdocs/site_exemple>
                 Options Indexes FollowSymLinks
                 Order allow,deny
