@@ -189,3 +189,5 @@ Réviser régulièrement les autorisations accordées et révoquer les accès no
 - DNS Security: A Complete Guide to Managing DNSSEC. (n.d.). Authentic Web. https://authenticweb.com/guides/a-complete-guide-to-managing-dnssec/
 
 - Constantin, L. (2020, July 30). DNSSEC explained: Why you might want to implement it on your domain. CSO Online. https://www.csoonline.com/article/3569277/dnssec-explained-why-you-might-want-to-implement-it-on-your-domain.html
+
+- OpenAI. (2023). ChatGPT (Feb 13 version) [Large language model]. https://chat.openai.com
