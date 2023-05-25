@@ -163,8 +163,6 @@ Réviser régulièrement les autorisations accordées et révoquer les accès no
 ##### Impact: 
 - Les changements technologiques et les nouveaux standards pourraient exposer l'enregistrement SOA à de nouvelles vulnérabilités ou à des incompatibilités potentielles.
 
-## Maintenance
-
 ## Bibliographie
 - Domain Name Services (DNS) Risk Assessment | CISA. (2021, April 23). Cybersecurity and Infrastructure Security Agency CISA. https://www.cisa.gov/resources-tools/resources/domain-name-services-dns-risk-assessment
 
