@@ -108,6 +108,10 @@ Enfin, Amazon AWS offre une grande flexibilité en termes de personnalisation de
 
 En conclusion, si vous recherchez une plateforme cloud fiable, évolutive, sécurisée et flexible pour votre entreprise, Amazon AWS est le choix judicieux par rapport à Microsoft Azure, Heroku et Digital Ocean.
 
+![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/a0b48eca-9faa-4017-a2af-d2af2c9ba328)
+Tableau : "Cloud pricing based on On-Demand rates" (Gil, 2023)
+
+
    - ### Traduction du choix d'architecture en schéma réseau
 
 
@@ -172,3 +176,4 @@ En conclusion, Amazon AWS s'avère être un choix judicieux pour les entreprises
 - Azure, M. (2016). Microsoft azure. línea]. Available: https://docs.microsoft.com/es-es/azure/virtual-machines/linux/quick-createportal.[Último acceso: 10 Diciembre 2017].
 - Gandhi, V. A., & Kumbharana, C. K. (2014). Comparative study of Amazon EC2 and Microsoft Azure cloud architecture. International Journal of Advanced Networking & Applications, 117-123.
 - Taylor, D. (2023, February 25). Heroku vs AWS: What is the Difference? Guru99. https://www.guru99.com/heroku-vs-aws.html
+- Gil, L. (2023). Cloud Pricing Comparison: AWS vs. Azure vs. Google Cloud Platform in 2023. CAST AI – Kubernetes Automation Platform. https://cast.ai/blog/cloud-pricing-comparison-aws-vs-azure-vs-google-cloud-platform/
