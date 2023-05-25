@@ -99,6 +99,46 @@ Solution : mettre des noms d'utilisateur et des mots de passe différents , en v
 
 ## Service web
 
+### Ajouter un site
+
+![Dokerfile web publique](https://github.com/Fire-Aspect/WoodyToys/assets/93075494/2a78afd3-9e23-4ac2-ba9b-3808e3811f43)
+
+- Pour chaque site nous créons un répertoire dans /usr/local/apache2/htdocs/ du nom du site. C'est ce qui va permettre à apache de voir les différents.
+
+- Ensuite on copie le contenu des sites (html, css et autre ressources) dans leurs répertoires respectif dans htdocs. Le contenu d'un site se trouve dans  un directory dans le répertoire "publique" du projet avec ses ressources , comme site_www ci dessous : 
+
+![Répertoire publique](https://github.com/Fire-Aspect/WoodyToys/assets/93075494/5060acc8-6824-4f59-ac2e-5ebaf7703298)
+
+- Par après nous allons rajouter notre nouveau site "exemple" dans le fichier httpd.conf avec cette structure : 
+
+<VirtualHost *:80>
+        ServerName exemple.m1-1.iglesias1602.site
+        DocumentRoot "/usr/local/apache2/htdocs/site_exemple"
+        ServerAdmin mail du gestionnaire
+
+        <Directory /usr/local/apache2/htdocs/site_exemple>
+                Options Indexes FollowSymLinks
+                Order allow,deny
+                Allow from all
+                Require all granted
+        </Directory>
+        <IfModule dir_module>
+                DirectoryIndex index.html
+        </IfModule>
+</VirtualHost>
+
+- La dernière étape est de renseigner le site dans notre SOA pour le rendre accessible de l'extérieur.
+On doit juste rajouter un record A avec cette structure : 
+
+exemple IN A 15.188.20.120
+
+### Maintenance
+
+- Si l'on veut mettre à jour un site : 
+  . D'abord s'assurer qu'il fonctionne bien et passe tout les test nécessaires 
+  . Ensuite on peut mettre les changements dans le répertoire publique du site et redémarrer le container 
+    web publique.
+
 ## DB
 
 ### Dockerfile
