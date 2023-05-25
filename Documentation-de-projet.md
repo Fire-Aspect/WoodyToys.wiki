@@ -181,7 +181,7 @@ Pour une connexion via Windows quand on télécharge la clé, on ouvre PowerShel
 `icacls.exe Woodytoys.pem /inheritance:r`
 
 
-Finalement on utilise la même commande qu'Amazon nous a donné pour se connecter : 
+Finalement, on utilise la même commande qu'Amazon nous a donné pour se connecter : 
 
 `
 ssh -i "Woodytoys.pem" ubuntu@ec2-15-188-20-120.eu-west-3.compute.amazonaws.com 
