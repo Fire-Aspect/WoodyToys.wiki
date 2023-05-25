@@ -152,31 +152,40 @@ Il faut d'abord aller dans le panel de connexion AWS et cliquer sur "Connect"
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/8da0d2ad-9b19-4b02-a805-6f5b7fccb7f3)
 
 Il y a moyen de se connecter directement ici:
+
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/ee310cb5-4799-419d-bd62-d941855e6cd8)
 
 Une autre manière de se connecter c'est via SSH, Il faudra d'abord aller dans les options de sécurité dans le panel AWS, cliquer sur 'Key Pairs'
+
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/19b9e243-cfad-4909-87ef-f84a92a38b43)
 
 Et puis créer une nouvelle clé avec le bouton 'Create Key Pair'
+
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/e62d3877-55af-4122-97a6-bf2f4c80d94a)
 
 On rempli les informations pour la clé, et on choisi le format .pem (Le format pour se connecter via SSH)
+
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/c4aceae5-050b-46a5-9a82-3ef22a5224c0)
 
 
 Avec la nouvelle clé créée on peut revenir sur l'instance EC2, cliquer encore une fois sur 'Connecter' et dans cette page il faut cliquer sur 'SSH Client'.
+
 ![image](https://github.com/Fire-Aspect/WoodyToys/assets/92795126/286f1a10-696f-41bd-8f05-db69319ed898)
 
 Amazon nous donne directement les étapes à suivre pour se connecter via Linux
 
 Pour une connexion via Windows quand on télécharge la clé, on ouvre PowerShell dans l'emplacement où on a téléchargé la clé. Il faut modifier les permissions du fichier avec les commandes suivantes :
-´´´
+`
 icacls.exe Woodytoys.pem /reset
-icacls.exe Woodytoys.pem /grant:r "$($env:username):(r)" 
-icacls.exe Woodytoys.pem /inheritance:r
-´´´
-Finalement on utilise la même commande qu'Amazon nous a donné pour se connecter : 
-´´´
-ssh -i "Woodytoys.pem" ubuntu@ec2-15-188-20-120.eu-west-3.compute.amazonaws.com 
 
-´´´
+icacls.exe Woodytoys.pem /grant:r "$($env:username):(r)" 
+
+icacls.exe Woodytoys.pem /inheritance:r
+`
+
+
+Finalement on utilise la même commande qu'Amazon nous a donné pour se connecter : 
+
+`
+ssh -i "Woodytoys.pem" ubuntu@ec2-15-188-20-120.eu-west-3.compute.amazonaws.com 
+`
